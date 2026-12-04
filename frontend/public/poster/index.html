@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ibid poster</title>
+<style>
+  @font-face { font-family: "Atkinson Hyperlegible"; src: url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Atkinson Hyperlegible"; src: url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2"); font-weight: 700; }
+  @font-face { font-family: "Atkinson Mono"; src: url(fonts/atkinson-hyperlegible-mono-latin-400-normal.woff2) format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Atkinson Mono"; src: url(fonts/atkinson-hyperlegible-mono-latin-700-normal.woff2) format("woff2"); font-weight: 700; }
+  @font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-400-normal.woff2) format("woff2"); font-weight: 400; }
+  @font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-600-normal.woff2) format("woff2"); font-weight: 600; }
+  @font-face { font-family: "Source Serif 4"; src: url(fonts/source-serif-4-latin-400-italic.woff2) format("woff2"); font-weight: 400; font-style: italic; }
+
+  /* True A2 portrait. Every size below is in mm or pt, so the print is exact. */
+  @page { size: 420mm 594mm; margin: 0; }
+
+  :root {
+    --paper: #ffffff; --ink: #161616; --ink2: #3f434a; --sunk: #f2f2ee;
+    --yellow: #ffe94d; --pink: #ff9fcd; --green: #8fe6b1; --blue: #aedcff;
+    --ok: #17643b; --magenta: #9c1452;
+    --sans: "Atkinson Hyperlegible", Arial, sans-serif;
+    --serif: "Source Serif 4", Georgia, serif;
+    --mono: "Atkinson Mono", "Courier New", monospace;
+    --line: 0.6mm solid var(--ink);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { background: #8a8c88; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .stage { padding: 24px 0; display: flex; justify-content: center; }
+  .sheet {
+    width: 420mm; height: 594mm; flex: none; overflow: hidden;
+    background: var(--paper); color: var(--ink);
+    font-family: var(--sans); font-size: 17pt; line-height: 1.36;
+    padding: 15mm 16mm 9mm; display: flex; flex-direction: column; gap: 6mm;
+    box-shadow: 0 6px 30px rgba(0, 0, 0, .35);
+  }
+  @media print {
+    html, body { background: #fff; }
+    .stage { padding: 0; display: block; }
+    .sheet { zoom: 1 !important; box-shadow: none; }
+  }
+
+  /* ── Masthead ── */
+  .mast { display: grid; grid-template-columns: auto 1fr; gap: 12mm; align-items: end; padding-bottom: 5mm; border-bottom: 1.2mm solid var(--ink); }
+  .word { font-weight: 700; font-size: 170pt; line-height: .86; letter-spacing: -0.035em; padding: 0 2.5mm;
+          background: linear-gradient(transparent 52%, var(--yellow) 52%, var(--yellow) 94%, transparent 94%); }
+  .tag { font-weight: 700; font-size: 52pt; line-height: 1.02; letter-spacing: -0.02em; }
+  .desc { margin-top: 4mm; font-size: 20pt; line-height: 1.34; color: var(--ink2); max-width: 230mm; }
+
+  /* ── The trail sentence ── */
+  .dict { font-family: var(--serif); font-size: 19pt; line-height: 1.4; color: var(--ink2); margin-bottom: 4mm; padding-left: 4mm; border-left: 1.2mm solid var(--yellow); }
+  .dict b { font-family: var(--sans); color: var(--ink); font-size: 22pt; }
+  .dict .ipa { font-family: var(--mono); font-size: 16pt; }
+  .dict .so { font-family: var(--sans); font-weight: 700; color: var(--ink); }
+  .trail { font-family: var(--serif); font-size: 29pt; line-height: 1.38; letter-spacing: -0.005em; }
+  .m { padding: 0 1.5mm; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .m1 { background: var(--pink); } .m2 { background: var(--green); } .m3 { background: var(--blue); }
+  .m4 { background: var(--yellow); } .m5 { background: var(--ink); color: #fff; }
+  .chip { display: inline-grid; place-items: center; min-width: 11mm; height: 11mm; padding: 0 1.6mm; margin-left: 1mm;
+          font: 700 19pt/1 var(--mono); vertical-align: 0.5em; border: var(--line); background: #fff; color: var(--ink); }
+
+  /* ── Sections ── */
+  .row { display: grid; gap: 6mm; }
+  .r1 { grid-template-columns: 4.3fr 7.7fr; }
+  .r3 { grid-template-columns: 1fr 1fr; }
+  .sec { display: flex; flex-direction: column; border: var(--line); }
+  .head { display: flex; align-items: center; gap: 5mm; padding: 2.8mm 6mm; border-bottom: var(--line); }
+  .head .n { font: 700 38pt/1 var(--mono); }
+  .head h2 { font-size: 26pt; line-height: 1.06; letter-spacing: -0.01em; }
+  .s1 .head { background: var(--pink); } .s2 .head { background: var(--green); } .s3 .head { background: var(--blue); }
+  .s4 .head { background: var(--yellow); } .s5 .head { background: var(--ink); color: #fff; }
+  .body { padding: 4.5mm 6mm 5mm; display: flex; flex-direction: column; gap: 3.5mm; flex: 1; }
+  .note { font-size: 16pt; color: var(--ink2); }
+  .arr { width: 10mm; height: 6mm; flex: none; overflow: visible; }
+  .arr path { fill: none; stroke: var(--ink); stroke-width: 3.4; stroke-linecap: round; stroke-linejoin: round; }
+  .arr.down { width: 5mm; height: 7mm; }
+  .arr.pink path { stroke: var(--magenta); }
+
+  /* [1] */
+  .big { font-weight: 700; font-size: 66pt; line-height: .92; letter-spacing: -0.03em; }
+  .bars { display: grid; grid-template-columns: auto 1fr; gap: 3mm 4mm; align-items: center; font-size: 15pt; }
+  .bars b { font-weight: 700; }
+  .bar { height: 10mm; border: var(--line); position: relative; background: #fff; }
+  .bar i { position: absolute; inset: 0 auto 0 0; border-right: var(--line); }
+  .bar span { position: relative; z-index: 1; font-weight: 700; padding-left: 3mm; line-height: 9mm; }
+
+  /* [2] */
+  .check { display: grid; grid-template-columns: 1fr auto 1.15fr; gap: 3mm; align-items: center; }
+  .box { border: var(--line); padding: 3mm 4mm; }
+  .box .t { font-size: 13.5pt; font-weight: 700; color: var(--ink2); margin-bottom: 1.5mm; }
+  .mine { font-size: 16.5pt; line-height: 1.45; }
+  .mine u { text-decoration: none; background: linear-gradient(var(--green), var(--green)) no-repeat 0 100% / 100% 1.2mm; }
+  .cite { font: 15pt var(--mono); color: var(--ink2); }
+  .src { font: 15.5pt/1.42 var(--serif); }
+  .src mark { background: var(--yellow); color: var(--ink); padding: 0 .8mm; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .found { display: inline-block; margin-top: 2mm; background: var(--green); font-weight: 700; font-size: 14pt; padding: .5mm 2mm; }
+  .states { display: flex; align-items: center; gap: 2.5mm; flex-wrap: wrap; font-size: 15pt; }
+  .st { font-weight: 700; padding: 1.2mm 3mm; border: var(--line); }
+  .st.v { background: var(--green); } .st.u { border-style: dashed; }
+  .via { font-size: 13.5pt; color: var(--ink2); }
+  .flag { color: var(--magenta); font-weight: 700; font-size: 14.5pt; }
+
+  /* [3] */
+  .pipe { display: grid; grid-template-columns: 1fr auto 1.15fr auto 1.15fr auto 1.15fr auto 1.15fr auto 1fr; align-items: stretch; gap: 0 1.5mm; }
+  .pipe .arr { align-self: center; }
+  .stage-box { border: var(--line); padding: 3mm 2.5mm; text-align: center; display: flex; flex-direction: column; justify-content: center; }
+  .stage-box b { font-size: 17pt; line-height: 1.1; }
+  .stage-box span { font-size: 13.5pt; color: var(--ink2); margin-top: 1mm; line-height: 1.15; }
+  .stage-box.a { background: var(--blue); } .stage-box.w { background: var(--green); }
+  .loops { display: grid; grid-template-columns: 1fr auto 1.15fr auto 1.15fr auto 1.15fr auto 1.15fr auto 1fr; gap: 0 1.5mm; height: 9mm; }
+  .loops div { display: flex; justify-content: center; gap: 4mm; }
+  .critic { display: flex; align-items: center; justify-content: space-between; gap: 6mm; background: var(--pink); border: var(--line); padding: 3mm 5mm; }
+  .critic b { font-size: 18pt; }
+  .critic span { font-size: 15pt; color: var(--magenta); font-weight: 700; text-align: right; }
+  .tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 3mm; font-size: 14.5pt; }
+  .tiers div { border: var(--line); padding: 1.6mm 3mm; }
+
+  /* [4] */
+  .flow { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0 2.5mm; align-items: center; }
+  .fb { border: var(--line); padding: 2mm 3.5mm; display: flex; justify-content: space-between; align-items: baseline; gap: 3mm; }
+  .fb b { font-size: 15.5pt; line-height: 1.15; }
+  .fb .num { font: 700 19pt/1.1 var(--mono); }
+  .fb.out { background: var(--sunk); }
+  .fb.out b { font-weight: 400; }
+  .fb.inc { background: var(--yellow); border-width: 0.9mm; }
+  .fb.inc .num { font-size: 22pt; white-space: nowrap; }
+  .vdown { display: flex; justify-content: center; height: 5mm; align-items: center; }
+  .flow .side { font-size: 14pt; color: var(--ink2); line-height: 1.3; }
+
+  /* [5] */
+  .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 5mm 6mm; }
+  .stat .v { font-weight: 700; font-size: 42pt; line-height: 1; letter-spacing: -0.02em; white-space: nowrap; }
+  .stat .v .mk { background: var(--green); padding: 0 1.5mm; }
+  .stat .l { font-size: 15.5pt; line-height: 1.3; margin-top: 1.5mm; }
+
+  /* Also / built with */
+  .also { display: flex; flex-direction: column; gap: 2.5mm; border-top: var(--line); padding-top: 3mm; }
+  .band { display: flex; align-items: center; gap: 4mm; }
+  .band h3 { font-size: 18pt; white-space: nowrap; min-width: 40mm; }
+  .pills { display: flex; flex-wrap: wrap; gap: 2.2mm; }
+  .pill { font-size: 15pt; padding: 1mm 3mm; border: 0.5mm solid var(--ink); white-space: nowrap; }
+  .pill.y { background: var(--yellow); } .pill.p { background: var(--pink); } .pill.g { background: var(--green); } .pill.b { background: var(--blue); }
+
+  /* Footer: the only small text */
+  .foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 6mm;
+          padding-top: 3mm; border-top: 1.2mm solid var(--ink); font-size: 12.5pt; color: var(--ink2); }
+  .foot b { color: var(--ink); }
+  .mini { font-weight: 700; font-size: 20pt; color: var(--ink); padding: 0 1mm;
+          background: linear-gradient(transparent 52%, var(--yellow) 52%, var(--yellow) 94%, transparent 94%); }
+</style>
+</head>
+<body>
+<div class="stage">
+<article class="sheet" id="sheet">
+
+  <header class="mast">
+    <div class="word">ibid.</div>
+    <div>
+      <p class="tag">Research you can check.</p>
+      <p class="desc">A multi-agent research assistant that finds the papers, extracts every finding with the sentence it came from, and helps you write a paper in which every claim is checked against its source.</p>
+    </div>
+  </header>
+
+  <section>
+    <p class="dict"><b>ibid.</b> <span class="ipa">/ˈɪb.ɪd/</span> <i>adverb</i> · short for Latin <i>ibidem</i>, “in the same place”: used in a citation to send the reader back to the source just named. <span class="so">Ibid sends every claim back to its source.</span></p>
+    <p class="trail">
+      <span class="m m1">Chatbots get the details of the papers they cite wrong</span><span class="chip">1</span>;
+      Ibid <span class="m m2">checks every sentence against its source</span><span class="chip">2</span>,
+      using <span class="m m3">agents that critique each other</span><span class="chip">3</span>,
+      keeps <span class="m m4">a live PRISMA record of every paper</span><span class="chip">4</span>,
+      and was <span class="m m5">measured, not assumed</span><span class="chip">5</span>.
+    </p>
+  </section>
+
+  <div class="row r1">
+    <section class="sec s1">
+      <div class="head"><span class="n">[1]</span><h2>Chatbot citations go wrong</h2></div>
+      <div class="body">
+        <div><div class="big">38%</div><p class="note">of DOIs from two leading chatbots led to the wrong paper or nowhere (14 of 37).</p></div>
+        <div class="bars" aria-label="DOIs that lead to the cited paper">
+          <span>Chatbots</span><div class="bar"><i style="width:62%;background:var(--pink)"></i><span>62%</span></div>
+          <b>Ibid</b><div class="bar"><i style="width:100%;background:var(--green)"></i><span>100%</span></div>
+        </div>
+        <p class="note">1 in 7 chatbot references also had a wrong title or didn’t exist.</p>
+      </div>
+    </section>
+
+    <section class="sec s2">
+      <div class="head"><span class="n">[2]</span><h2>Every sentence, checked against its source</h2></div>
+      <div class="body">
+        <div class="check">
+          <div class="box">
+            <p class="t">Your manuscript</p>
+            <p class="mine"><u>Repeated retrieval improves long-term retention compared with restudying</u> <span class="cite">(Larsen, 2018)</span>.</p>
+          </div>
+          <svg class="arr" viewBox="0 0 36 20" aria-hidden="true"><path d="M3 10 H31 M23 3 L32 10 L23 17"/></svg>
+          <div class="box">
+            <p class="t">Larsen 2018 · abstract</p>
+            <p class="src">…evidence has emerged that <mark>repeated retrieval of information significantly improves retention compared to repeated studying.</mark></p>
+            <span class="found">✓ Found verbatim</span>
+          </div>
+        </div>
+        <div class="states">
+          <span class="st v">Verified</span><span class="via">you edit</span><svg class="arr" viewBox="0 0 36 20" aria-hidden="true"><path d="M3 10 H31 M23 3 L32 10 L23 17"/></svg>
+          <span class="st u">Unchecked</span><span class="via">Check</span><svg class="arr" viewBox="0 0 36 20" aria-hidden="true"><path d="M3 10 H31 M23 3 L32 10 L23 17"/></svg>
+          <span class="st v">Verified</span>
+          <span class="flag">or flagged: weak · unsupported · needs a citation</span>
+        </div>
+        <p class="note">Code finds each quote word for word in the paper; a critic model judges whether it really supports the sentence.</p>
+      </div>
+    </section>
+  </div>
+
+  <section class="sec s3">
+    <div class="head"><span class="n">[3]</span><h2>Agents that critique each other</h2></div>
+    <div class="body">
+      <div class="pipe">
+        <div class="stage-box"><b>Your question</b><span>or your own paper</span></div>
+        <svg class="arr" viewBox="0 0 36 20" aria-hidden="true"><path d="M3 10 H31 M23 3 L32 10 L23 17"/></svg>
+        <div class="stage-box a"><b>Retrieval</b><span>5 databases</span></div>
+        <svg class="arr" viewBox="0 0 36 20" aria-hidden="true"><path d="M3 10 H31 M23 3 L32 10 L23 17"/></svg>
+        <div class="stage-box a"><b>Screening</b><span>AI, then you</span></div>
+        <svg class="arr" viewBox="0 0 36 20" aria-hidden="true"><path d="M3 10 H31 M23 3 L32 10 L23 17"/></svg>
+        <div class="stage-box a"><b>Extraction</b><span>a quote per finding</span></div>
+        <svg class="arr" viewBox="0 0 36 20" aria-hidden="true"><path d="M3 10 H31 M23 3 L32 10 L23 17"/></svg>
+        <div class="stage-box a"><b>Synthesis</b><span>agree · disagree</span></div>
+        <svg class="arr" viewBox="0 0 36 20" aria-hidden="true"><path d="M3 10 H31 M23 3 L32 10 L23 17"/></svg>
+        <div class="stage-box w"><b>Writer</b><span>verified draft</span></div>
+      </div>
+      <div class="loops" aria-hidden="true">
+        <div></div><div></div>
+        <div><svg class="arr down pink" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 2 V24 M3 16 L10 25 L17 16"/></svg><svg class="arr down pink" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 26 V4 M3 12 L10 3 L17 12"/></svg></div><div></div>
+        <div><svg class="arr down pink" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 2 V24 M3 16 L10 25 L17 16"/></svg><svg class="arr down pink" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 26 V4 M3 12 L10 3 L17 12"/></svg></div><div></div>
+        <div><svg class="arr down pink" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 2 V24 M3 16 L10 25 L17 16"/></svg><svg class="arr down pink" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 26 V4 M3 12 L10 3 L17 12"/></svg></div><div></div>
+        <div><svg class="arr down pink" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 2 V24 M3 16 L10 25 L17 16"/></svg><svg class="arr down pink" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 26 V4 M3 12 L10 3 L17 12"/></svg></div><div></div>
+        <div><svg class="arr down pink" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 2 V24 M3 16 L10 25 L17 16"/></svg><svg class="arr down pink" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 26 V4 M3 12 L10 3 L17 12"/></svg></div>
+      </div>
+      <div class="critic"><b>Critic agent after every stage: an adversarial model plus code checks</b><span>issues go back to the agent · up to 2 retries</span></div>
+      <div class="tiers">
+        <div><b>Fast</b> · Claude Haiku 5.5 · screen, extract</div>
+        <div><b>Smart</b> · Gemini 3.6 Flash · critic, write</div>
+        <div><b>Deep</b> · Gemini 3.8 Flash · full papers</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="row r3">
+    <section class="sec s4">
+      <div class="head"><span class="n">[4]</span><h2>A PRISMA diagram that updates itself</h2></div>
+      <div class="body">
+        <div class="flow" aria-label="PRISMA flow of a comprehensive review">
+          <div class="fb"><b>Records found</b><span class="num">1,537</span></div><svg class="arr" viewBox="0 0 36 20" aria-hidden="true"><path d="M3 10 H31 M23 3 L32 10 L23 17"/></svg><div class="fb out"><b>Duplicates and extras</b><span class="num">1,037</span></div>
+          <div class="vdown"><svg class="arr down" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 2 V24 M3 16 L10 25 L17 16"/></svg></div><div></div><div></div>
+          <div class="fb"><b>Screened by AI</b><span class="num">500</span></div><svg class="arr" viewBox="0 0 36 20" aria-hidden="true"><path d="M3 10 H31 M23 3 L32 10 L23 17"/></svg><div class="fb out"><b>Not relevant</b><span class="num">185</span></div>
+          <div class="vdown"><svg class="arr down" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 2 V24 M3 16 L10 25 L17 16"/></svg></div><div></div><div></div>
+          <div class="fb"><b>Assessed</b><span class="num">315</span></div><svg class="arr" viewBox="0 0 36 20" aria-hidden="true"><path d="M3 10 H31 M23 3 L32 10 L23 17"/></svg><div class="fb out"><b>Excluded, with reasons</b><span class="num">238</span></div>
+          <div class="vdown"><svg class="arr down" viewBox="0 0 20 28" aria-hidden="true"><path d="M10 2 V24 M3 16 L10 25 L17 16"/></svg></div><div></div><div></div>
+          <div class="fb inc"><b>Included</b><span class="num">77 papers</span></div><div></div><p class="side">Include or exclude any paper yourself; added papers and citation searches count too.</p>
+        </div>
+        <p class="note">Every record keeps why it was kept or dropped, so the diagram is computed, never typed. Export as SVG or PNG.</p>
+      </div>
+    </section>
+
+    <section class="sec s5">
+      <div class="head"><span class="n">[5]</span><h2>Measured, not assumed</h2></div>
+      <div class="body">
+        <div class="stats">
+          <div class="stat"><div class="v">100%</div><div class="l">of Ibid’s references matched a real paper, every DOI correct (28 of 28)</div></div>
+          <div class="stat"><div class="v">76→<span class="mk">89%</span></div><div class="l">of claims judged supported: first draft → after Ibid’s checks</div></div>
+          <div class="stat"><div class="v">3 min</div><div class="l">for a comprehensive review: 1,537 records to 77 papers, $0.49 (≈ ₹42)</div></div>
+          <div class="stat"><div class="v">½ cost</div><div class="l">screening with Claude Haiku 5.5, same accuracy as the model it replaced</div></div>
+        </div>
+        <p class="note">Three research questions; claims judged by Claude Sonnet 5.5, a different model family.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="also">
+    <div class="band">
+      <h3>Also in Ibid</h3>
+      <div class="pills">
+        <span class="pill y">Write your paper, cite with @</span>
+        <span class="pill g">Import your own manuscript</span>
+        <span class="pill b">Chat with any paper</span>
+        <span class="pill p">Citation searching</span>
+        <span class="pill">Export Word · LaTeX · BibTeX</span>
+      </div>
+    </div>
+    <div class="band">
+      <h3>Built with</h3>
+      <div class="pills">
+        <span class="pill">FastAPI + SSE</span><span class="pill">React</span><span class="pill">TipTap</span><span class="pill">SQLite</span><span class="pill">OpenRouter</span>
+        <span class="pill">OpenAlex · Semantic Scholar · arXiv · PubMed · Europe PMC</span>
+      </div>
+    </div>
+  </div>
+
+  <footer class="foot">
+    <span class="mini">ibid.</span>
+    <span><b>Amaan Surti</b> · Enrollment No. 23000146 · BTech CSE (LY) · CSE703 Agentic AI · Course in-charge: Prof. Ashish Jani · Navrachana University</span>
+  </footer>
+
+</article>
+</div>
+<script>
+  // Shrink the true-size sheet to fit the window for viewing; printing resets it to 100%.
+  (function () {
+    var sheet = document.getElementById('sheet');
+    function fit() {
+      sheet.style.zoom = 1;
+      var s = Math.min((window.innerWidth - 32) / sheet.offsetWidth, (window.innerHeight - 48) / sheet.offsetHeight, 1);
+      sheet.style.zoom = s;
+    }
+    window.addEventListener('resize', fit);
+    window.addEventListener('beforeprint', function () { sheet.style.zoom = 1; });
+    window.addEventListener('afterprint', fit);
+    if (document.fonts) document.fonts.ready.then(fit);
+    fit();
+  })();
+</script>
+</body>
+</html>

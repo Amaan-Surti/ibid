@@ -1,0 +1,1197 @@
+[
+ {
+  "model": "anthropic/claude-sonnet-5.5",
+  "screen": {
+   "L3": 0.8,
+   "L4": 0.4,
+   "L7": 0.6,
+   "L8": 0.95,
+   "L9": 0.9,
+   "L16": 1.0,
+   "L20": 0.5,
+   "L21": 0.5,
+   "L27": 0.7,
+   "L52": 0.9,
+   "L53": 0.4,
+   "L58": 0.6,
+   "L61": 0.4,
+   "L70": 0.5,
+   "L71": 0.6,
+   "L73": 0.85,
+   "L76": 0.6,
+   "L1": 0.3,
+   "L2": 0.2,
+   "L5": 0.2,
+   "L6": 0.3,
+   "L10": 0.5,
+   "L11": 0.35,
+   "L12": 0.45,
+   "L13": 0.4,
+   "L14": 0.4,
+   "L15": 0.5,
+   "L17": 0.65,
+   "L18": 0.3,
+   "L19": 0.25,
+   "L26": 0.0,
+   "L28": 0.2,
+   "L29": 0.15,
+   "L30": 0.1,
+   "L31": 0.05,
+   "L32": 0.05,
+   "L33": 0.0
+  },
+  "extract": [
+   {
+    "paper": "Moreira2019",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Reviewed classroom studies generally favor retrieval practice over repeated study or no activity, but results against alternative learning strategies such as concept mapping were less conclusive, with some finding no advantage for tests.",
+    "seconds": 3.5
+   },
+   {
+    "paper": "Goossens2013",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Words learned by retrieval practice were recalled better than restudied words after one week on cued recall, though there was no difference in recognition.",
+    "seconds": 2.8
+   },
+   {
+    "paper": "Larsen2018",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "The review states that strong evidence shows repeated retrieval significantly improves retention compared with repeated studying, and discusses how educators can implement it using test format, spacing and feedback.",
+    "seconds": 2.4
+   },
+   {
+    "paper": "Hui2021",
+    "ok": true,
+    "verified": true,
+    "direction": "not_reported",
+    "finding": "Individual performance feedback increased later use of retrieval practice, especially in the long term among students who had experienced its benefits, but the abstract does not report the size of the retention advantage of retrieval practice over restudying.",
+    "seconds": 3.3
+   },
+   {
+    "paper": "Kubik2020",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Covert retrieval practice enhanced long-term retention over restudy (a direct testing effect), and enacting the retrieved items improved retention further beyond covert retrieval.",
+    "seconds": 4.0
+   },
+   {
+    "paper": "Kubik2021",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "The editorial concludes that retrieval and feedback practices are effective and robust tools for enhancing learning and teaching, while the special issue examines when, for whom and under what conditions they work.",
+    "seconds": 3.0
+   },
+   {
+    "paper": "Greving2020",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Restudy outperformed both testing conditions overall, but its advantage disappeared with longer retention intervals, and adaptive testing did not generally beat non-adaptive testing.",
+    "seconds": 3.4
+   },
+   {
+    "paper": "Yusof2025",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Students who used ChatGPT-assisted retrieval practice scored significantly higher on final exams than students in previous cohorts who did not.",
+    "seconds": 4.0
+   },
+   {
+    "paper": "Zhang2022",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "IF produced a slightly greater body weight reduction than CCR, but BMI did not differ significantly between the two approaches.",
+    "seconds": 3.3
+   },
+   {
+    "paper": "Overland2018",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Both intermittent fasting and continuous energy restriction were safe and effective for weight loss in adults with type 1 diabetes and overweight or obesity, with no superiority of intermittent fasting reported.",
+    "seconds": 3.2
+   },
+   {
+    "paper": "Lakhani2025",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "IF showed substantial short-term reductions in HbA1c, fasting glucose and body weight, while CCR was linked to enduring metabolic improvements such as decreased visceral fat, and both approaches had constraints.",
+    "seconds": 3.1
+   },
+   {
+    "paper": "Wu2025",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Most intermittent fasting regimens produced weight loss comparable to continuous energy restriction with similar absolute energy restriction, so weight loss depends mainly on the extent of energy restriction rather than mealtime pattern.",
+    "seconds": 4.5
+   },
+   {
+    "paper": "SemnaniAzad2025",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Only alternate day fasting showed a small additional weight loss versus continuous energy restriction (mainly in trials under 24 weeks), while other intermittent fasting strategies were similar to continuous energy restriction and longer trials showed no difference.",
+    "seconds": 4.0
+   },
+   {
+    "paper": "Catenacci2025",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "4:3 intermittent fasting produced modestly greater 12-month weight loss than daily caloric restriction when both were delivered within a high-intensity behavioral weight loss program.",
+    "seconds": 4.1
+   },
+   {
+    "paper": "Arciero2023",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Both diets improved weight and health measures, but intermittent fasting with protein pacing produced greater reductions in weight, total fat and visceral fat than caloric restriction despite similar energy intake and physical activity.",
+    "seconds": 3.9
+   },
+   {
+    "paper": "Teong2026",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Both iTRE and CR produced greater weight loss than standard care, with no difference reported between them, but they appeared to act through different behavioural pathways, with disinhibition mediating about 15% of the effect in CR.",
+    "seconds": 3.6
+   },
+   {
+    "paper": "Kadi2008",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Testosterone, in both long-term and short-term use, increases muscle fibre hypertrophy by enhancing protein synthesis and by activating satellite cells and myonuclear accretion.",
+    "seconds": 3.4
+   },
+   {
+    "paper": "Egner2013",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Brief testosterone treatment in mice increased myonuclei and fibre size, and the elevated myonuclei persisted for 3 months after withdrawal, enabling significant overload hypertrophy that controls did not show.",
+    "seconds": 3.9
+   },
+   {
+    "paper": "Fink2017",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "The review concludes that supplementation with AAS and other hormones might lead to supraphysiological muscle hypertrophy, especially when compounds are combined, while acute RT-induced hormonal elevations do not appear to be directly correlated with muscle growth.",
+    "seconds": 3.2
+   },
+   {
+    "paper": "Yu2014",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Doped athletes had significantly higher lean leg mass, capillaries per fibre and myonuclei per fibre than Clean athletes, with dose-dependent increases in lean body mass and muscle fiber area, although absolute and relative maximal squat force were lower in the Doped group.",
+    "seconds": 4.2
+   },
+   {
+    "paper": "Kibble1987",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Anabolic steroids increase muscle mass and strength only in already weight-trained athletes who keep up intensive training and high-protein, high-calorie diets, and they carry frequent, sometimes serious and irreversible adverse effects.",
+    "seconds": 3.0
+   },
+   {
+    "paper": "Parr2018",
+    "ok": true,
+    "verified": true,
+    "direction": "not_reported",
+    "finding": "This narrative review summarises the signalling mechanisms by which doping agents promote muscle hypertrophy, noting that genomic steroid pathways are well characterised while non-genomic actions and SARM and \u03b22-agonist mechanisms need further research; it reports no quantitative effect on muscle mass.",
+    "seconds": 3.3
+   },
+   {
+    "paper": "Hassan2023",
+    "ok": true,
+    "verified": true,
+    "direction": "negative",
+    "finding": "Nandrolone decanoate caused toxic changes in cardiac and skeletal muscle of rats (degeneration, necrosis, oxidative stress, adverse lipid changes), which were reduced by silymarin and fenugreek seeds extract; muscle mass gains were not assessed.",
+    "seconds": 3.3
+   },
+   {
+    "paper": "Gawin2026",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "These agents can increase lean body mass, but evidence for consistent gains in muscle strength and physical performance is limited, and safety risks are insufficiently characterized.",
+    "seconds": 3.2
+   }
+  ],
+  "screen_errors": 0,
+  "seconds": 15.5,
+  "cost_usd": 0.2102
+ },
+ {
+  "model": "google/gemini-3.5-flash-lite",
+  "screen": {
+   "L3": 1.0,
+   "L4": 1.0,
+   "L7": 1.0,
+   "L8": 1.0,
+   "L9": 1.0,
+   "L16": 1.0,
+   "L20": 1.0,
+   "L21": 1.0,
+   "L27": 1.0,
+   "L52": 1.0,
+   "L53": 1.0,
+   "L58": 1.0,
+   "L61": 1.0,
+   "L70": 1.0,
+   "L71": 1.0,
+   "L73": 1.0,
+   "L76": 1.0,
+   "L1": 1.0,
+   "L2": 1.0,
+   "L5": 1.0,
+   "L6": 1.0,
+   "L10": 1.0,
+   "L11": 1.0,
+   "L12": 1.0,
+   "L13": 1.0,
+   "L14": 1.0,
+   "L15": 1.0,
+   "L17": 1.0,
+   "L18": 1.0,
+   "L19": 1.0,
+   "L26": 0.0,
+   "L28": 0.5,
+   "L29": 0.0,
+   "L30": 0.0,
+   "L31": 0.0,
+   "L32": 0.0,
+   "L33": 0.0
+  },
+  "extract": [
+   {
+    "paper": "Moreira2019",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "While studies comparing retrieval practice to repeated study generally favored retrieval practice, studies comparing it to alternative control conditions and learning strategies were less conclusive, with some finding no advantage for tests.",
+    "seconds": 1.6
+   },
+   {
+    "paper": "Goossens2013",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Words learned by retrieval practice were recalled better than words learned by additional study, but there was no difference in recognition.",
+    "seconds": 1.6
+   },
+   {
+    "paper": "Larsen2018",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Repeated retrieval of information significantly improves long-term retention compared to repeated studying.",
+    "seconds": 1.6
+   },
+   {
+    "paper": "Hui2021",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Individual performance feedback and general instruction both enhanced the use of retrieval practice in the short term, but only individual feedback led to enhanced use in the long term for students who experienced its benefits.",
+    "seconds": 3.3
+   },
+   {
+    "paper": "Kubik2020",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Enacted retrieval leads to better long-term retention than covert retrieval or restudy practice.",
+    "seconds": 1.8
+   },
+   {
+    "paper": "Kubik2021",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Retrieval and feedback practices are effective and robust tools to enhance learning and teaching.",
+    "seconds": 3.1
+   },
+   {
+    "paper": "Greving2020",
+    "ok": true,
+    "verified": true,
+    "direction": "negative",
+    "finding": "Restudy outperformed both testing conditions in the surprise criterial test in Week 4, while adaptive testing performed equally well as non-adaptive testing.",
+    "seconds": 3.1
+   },
+   {
+    "paper": "Yusof2025",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Students who engaged in AI-assisted retrieval practice using ChatGPT performed significantly better on their final exams compared to those who did not.",
+    "seconds": 1.6
+   },
+   {
+    "paper": "Zhang2022",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Intermittent fasting showed a significantly greater reduction in body weight compared to continuous calorie restriction, but there was no significant difference in BMI between the two approaches.",
+    "seconds": 1.7
+   },
+   {
+    "paper": "Overland2018",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Both intermittent fasting and continuous energy restriction are safe and effective weight loss approaches for people with type 1 diabetes and overweight or obesity, with no significant difference reported between the two methods regarding superiority.",
+    "seconds": 1.7
+   },
+   {
+    "paper": "Lakhani2025",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Both intermittent fasting and continuous calorie restriction show benefits for glycemic regulation and weight reduction with certain short-term and enduring advantages as well as constraints for each approach.",
+    "seconds": 1.7
+   },
+   {
+    "paper": "Wu2025",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Effectiveness in weight loss mainly depends on the extent of the energy restriction, regardless of the mealtime patterns.",
+    "seconds": 1.7
+   },
+   {
+    "paper": "SemnaniAzad2025",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Alternate day fasting showed some benefit in body weight reduction compared with continuous energy restriction, while overall intermittent fasting diets generally showed similar benefits to continuous energy restriction for weight loss and cardiometabolic risk factors.",
+    "seconds": 1.8
+   },
+   {
+    "paper": "Catenacci2025",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Compared with daily calorie restriction, 4:3 intermittent fasting resulted in modestly greater weight loss among adults with overweight or obesity enrolled in a 12-month behavioral weight loss program.",
+    "seconds": 2.1
+   },
+   {
+    "paper": "Arciero2023",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Intermittent fasting combined with protein pacing resulted in greater reductions in body weight, total fat mass, and visceral fat mass compared with caloric restriction in adults with obesity.",
+    "seconds": 1.8
+   },
+   {
+    "paper": "Teong2026",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Both intermittent fasting and calorie restriction effectively induce weight loss, but they potentially act through distinct behavioural pathways, with disinhibition playing a more prominent role in calorie restriction.",
+    "seconds": 2.0
+   },
+   {
+    "paper": "Kadi2008",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Testosterone usage enhances muscle mass and fibre hypertrophy by increasing protein synthesis, activating satellite cells, and promoting myonuclear accretion.",
+    "seconds": 1.3
+   },
+   {
+    "paper": "Egner2013",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "An episodic exposure to anabolic steroids induces a lasting elevated number of myonuclei in muscle cells that acts as a cellular memory mechanism facilitating subsequent muscle overload hypertrophy long after drug withdrawal.",
+    "seconds": 1.9
+   },
+   {
+    "paper": "Fink2017",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Supplementation with anabolic-androgenic steroids and other hormones can lead to supraphysiological muscle hypertrophy, especially when different compounds are combined.",
+    "seconds": 1.8
+   },
+   {
+    "paper": "Yu2014",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Long-term AAS supplementation led to increases in lean leg mass and muscle fiber size in a dose-dependent manner, though absolute and relative maximal squat force showed mixed results.",
+    "seconds": 1.8
+   },
+   {
+    "paper": "Kibble1987",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Anabolic steroids increase protein synthesis in skeletal muscles, and increases in muscle mass and strength are observed in athletes who are weight-trained and maintain intensive training and high-protein, high-calorie diets.",
+    "seconds": 1.9
+   },
+   {
+    "paper": "Parr2018",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Various performance-enhancing agents such as anabolic steroids, SARMs, beta2-agonists, ER-beta agonists, and peptide hormones promote muscle hypertrophy through distinct genomic and non-genomic mechanisms.",
+    "seconds": 2.3
+   },
+   {
+    "paper": "Hassan2023",
+    "ok": true,
+    "verified": true,
+    "direction": "not_reported",
+    "finding": "Anabolic steroids have a toxic effect on the cardiac and skeletal muscles of albino rats with improvement by treatment with fenugreek seeds extract and silymarin.",
+    "seconds": 1.7
+   },
+   {
+    "paper": "Gawin2026",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "While emerging muscle growth-promoting agents can promote increases in lean body mass, evidence demonstrating consistent improvements in muscle strength and physical performance remains limited.",
+    "seconds": 2.2
+   }
+  ],
+  "screen_errors": 0,
+  "seconds": 9.5,
+  "cost_usd": 0.0256
+ },
+ {
+  "model": "anthropic/claude-haiku-5.5",
+  "screen": {
+   "L3": 0.6,
+   "L4": 0.3,
+   "L7": 0.6,
+   "L8": 0.8,
+   "L9": 0.6,
+   "L16": 0.9,
+   "L20": 0.5,
+   "L21": 0.6,
+   "L27": 0.5,
+   "L52": 0.7,
+   "L53": 0.6,
+   "L58": 0.6,
+   "L61": 0.6,
+   "L70": 0.5,
+   "L71": 0.5,
+   "L73": 0.7,
+   "L76": 0.6,
+   "L1": 0.6,
+   "L2": 0.3,
+   "L5": 0.3,
+   "L6": 0.4,
+   "L10": 0.4,
+   "L11": 0.3,
+   "L12": 0.4,
+   "L13": 0.5,
+   "L14": 0.4,
+   "L15": 0.4,
+   "L17": 0.5,
+   "L18": 0.3,
+   "L19": 0.3,
+   "L26": 0.1,
+   "L28": 0.3,
+   "L29": 0.2,
+   "L30": 0.2,
+   "L31": 0.1,
+   "L32": 0.05,
+   "L33": 0.05
+  },
+  "extract": [
+   {
+    "paper": "Moreira2019",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Retrieval practice is generally favorable for learning in classroom settings, with or without feedback, but evidence is not yet sufficient to determine whether it is as beneficial as alternative classroom learning activities such as concept mapping, since studies comparing it to active alternatives were less conclusive and some found no advantage.",
+    "seconds": 2.9
+   },
+   {
+    "paper": "Goossens2013",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Words learned by retrieval practice were recalled better than words learned by restudy after one week, but there was no difference in multiple-choice recognition.",
+    "seconds": 2.2
+   },
+   {
+    "paper": "Larsen2018",
+    "ok": true,
+    "verified": true,
+    "direction": "not_reported",
+    "finding": "The review argues that repeated retrieval practice improves long-term retention relative to repeated studying, and that spacing, test format, and feedback can be used to strengthen this effect in education.",
+    "seconds": 3.9
+   },
+   {
+    "paper": "Hui2021",
+    "ok": true,
+    "verified": true,
+    "direction": "not_reported",
+    "finding": "Individual performance feedback showing students the benefits of retrieval practice increased their use of retrieval practice, and only individual feedback sustained this increase in the long term among students who had experienced its benefits; the abstract does not report a retention comparison of retrieval practice versus restudy.",
+    "seconds": 4.8
+   },
+   {
+    "paper": "Kubik2020",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Covert retrieval improved long-term retention relative to restudy, and enacted retrieval further improved long-term retention beyond covert retrieval in both experiments.",
+    "seconds": 2.4
+   },
+   {
+    "paper": "Kubik2021",
+    "ok": true,
+    "verified": true,
+    "direction": "not_reported",
+    "finding": "The editorial concludes that retrieval and feedback practices are effective and robust tools for enhancing learning and teaching, but it reports no original result on long-term retention versus restudying.",
+    "seconds": 3.7
+   },
+   {
+    "paper": "Greving2020",
+    "ok": true,
+    "verified": true,
+    "direction": "negative",
+    "finding": "Restudy outperformed both adaptive and non-adaptive retrieval practice on the Week 4 test, and adaptive testing did not differ from non-adaptive testing; the restudy advantage disappeared with longer retention intervals, and adaptive testing outperformed non-adaptive testing only when students fully read the assignments and intervals increased.",
+    "seconds": 4.2
+   },
+   {
+    "paper": "Yusof2025",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Students who used ChatGPT-assisted retrieval practice performed significantly better on final exams than students from earlier cohorts who did not use it; the study does not measure long-term retention or compare against restudying.",
+    "seconds": 4.4
+   },
+   {
+    "paper": "Zhang2022",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "IF produced a significantly greater reduction in body weight than CCR, but BMI did not differ significantly between the two approaches, so IF may be superior only in some respects.",
+    "seconds": 4.7
+   },
+   {
+    "paper": "Overland2018",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Both intermittent fasting and continuous energy restriction were safe, with no adverse events and unchanged hypoglycaemia rates, and both produced weight loss in adults with type 1 diabetes and overweight or obesity; the abstract does not report intermittent fasting as superior to continuous restriction.",
+    "seconds": 5.6
+   },
+   {
+    "paper": "Lakhani2025",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "IF produced substantial short-term reductions in HbA1c, fasting glucose and body weight, whereas CCR was linked to more enduring metabolic benefits, including decreased visceral fat and improved insulin sensitivity; both approaches had constraints.",
+    "seconds": 5.3
+   },
+   {
+    "paper": "Wu2025",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Most IF regimens produced weight loss comparable to CER regimens with similar absolute energy restriction, so weight loss mainly depends on the extent of energy restriction rather than meal timing pattern.",
+    "seconds": 3.5
+   },
+   {
+    "paper": "SemnaniAzad2025",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Intermittent fasting diets had similar weight-loss and cardiometabolic benefits to continuous energy restriction overall, with alternate day fasting showing a small additional weight reduction versus continuous energy restriction only in shorter trials.",
+    "seconds": 5.2
+   },
+   {
+    "paper": "Catenacci2025",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "At 12 months, 4:3 IMF produced modestly greater weight loss than daily caloric restriction among adults with overweight or obesity in a high-intensity behavioral program.",
+    "seconds": 5.2
+   },
+   {
+    "paper": "Arciero2023",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "IF-P produced greater reductions in weight, total and visceral fat mass, and desire to eat than a matched caloric restriction diet over 9 weeks, despite similar energy intake and activity expenditure.",
+    "seconds": 3.7
+   },
+   {
+    "paper": "Teong2026",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Both intermittent fasting and calorie restriction produced greater weight loss than standard care, but the abstract reports no superiority of intermittent fasting over calorie restriction, and the two act through different behavioural pathways, with disinhibition mediating weight loss in the CR group.",
+    "seconds": 5.5
+   },
+   {
+    "paper": "Kadi2008",
+    "ok": true,
+    "verified": true,
+    "direction": "not_reported",
+    "finding": "Testosterone, through androgen-receptor-dependent (and possibly independent) mechanisms, enhances muscle fibre hypertrophy by increasing protein synthesis and recruiting satellite cells, which gives users an unfair performance advantage; long-term regenerative effects remain unknown.",
+    "seconds": 4.1
+   },
+   {
+    "paper": "Egner2013",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "A brief anabolic steroid exposure increased myonuclei number that persisted for at least 3 months after drug withdrawal, and these elevated nuclei were associated with greater subsequent overload hypertrophy (31% vs no significant growth in controls), suggesting a lasting cellular memory.",
+    "seconds": 2.8
+   },
+   {
+    "paper": "Fink2017",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Supplementation with AAS and other hormones might lead to supraphysiological muscle hypertrophy, especially when different compounds are combined, whereas acute resistance training-induced hormonal elevations do not seem directly correlated with muscle growth.",
+    "seconds": 2.4
+   },
+   {
+    "paper": "Yu2014",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Long-term AAS use was associated with higher lean leg mass, larger muscle fibre size and dose-dependent increases in muscle mass, although absolute and relative maximal squat strength were lower in doped athletes than in clean athletes.",
+    "seconds": 3.1
+   },
+   {
+    "paper": "Kibble1987",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Anabolic steroids increase muscle mass and strength only in already weight-trained athletes who train intensively and eat high-protein, high-calorie diets, while frequently causing serious adverse effects.",
+    "seconds": 2.1
+   },
+   {
+    "paper": "Parr2018",
+    "ok": true,
+    "verified": false,
+    "direction": "not_reported",
+    "finding": "The review finds that genomic steroid signalling pathways are well characterised while non-genomic, SARM, and \u03b22-agonist mechanisms need further research, and ER-\u03b2 agonists are a promising alternative for treating muscle-wasting diseases.",
+    "seconds": 2.7
+   },
+   {
+    "paper": "Hassan2023",
+    "ok": true,
+    "verified": true,
+    "direction": "negative",
+    "finding": "Nandrolone decanoate caused toxic effects on cardiac and skeletal muscles in male albino rats (lower HDL, higher cholesterol, triglycerides, LDL, troponin I, degenerative changes and necrosis, reduced antioxidant enzymes), and silymarin and fenugreek seed extract provided partial protection.",
+    "seconds": 2.9
+   },
+   {
+    "paper": "Gawin2026",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "These agents can increase lean body mass, but evidence for consistent improvements in muscle strength and physical performance is limited and long-term safety remains insufficiently characterized.",
+    "seconds": 2.5
+   }
+  ],
+  "screen_errors": 0,
+  "seconds": 16.4,
+  "cost_usd": 0.0136
+ },
+ {
+  "model": "deepseek/deepseek-v4.1-flash",
+  "screen": {
+   "L3": 1.0,
+   "L4": 0.5,
+   "L7": 0.5,
+   "L8": 1.0,
+   "L9": 1.0,
+   "L16": 1.0,
+   "L20": 0.5,
+   "L21": 0.5,
+   "L27": 0.5,
+   "L52": 0.5,
+   "L53": 0.5,
+   "L58": 0.5,
+   "L61": 0.5,
+   "L70": 0.5,
+   "L71": 0.5,
+   "L73": 1.0,
+   "L76": 0.5,
+   "L1": 0.5,
+   "L2": 0.5,
+   "L5": 0.5,
+   "L6": 0.5,
+   "L10": 0.5,
+   "L11": 0.5,
+   "L12": 0.5,
+   "L13": 0.5,
+   "L14": 0.5,
+   "L15": 0.5,
+   "L17": 0.5,
+   "L18": 0.5,
+   "L19": 0.5,
+   "L26": 0.0,
+   "L28": 0.0,
+   "L29": 0.0,
+   "L30": 0.0,
+   "L31": 0.0,
+   "L32": 0.0,
+   "L33": 0.0
+  },
+  "extract": [
+   {
+    "paper": "Moreira2019",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Reviewed classroom studies generally support retrieval practice for improving learning relative to repeated study or no-activity, but evidence is inconclusive about whether it is better than alternative classroom learning strategies.",
+    "seconds": 3.2
+   },
+   {
+    "paper": "Goossens2013",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Words learned by retrieval practice were recalled better than words learned by restudy, but there was no difference in recognition; children in the word pairs condition outperformed those in the story condition.",
+    "seconds": 9.4
+   },
+   {
+    "paper": "Larsen2018",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Repeated retrieval of information significantly improves long-term retention compared with repeated studying.",
+    "seconds": 2.5
+   },
+   {
+    "paper": "Hui2021",
+    "ok": true,
+    "verified": true,
+    "direction": "not_reported",
+    "finding": "Individual feedback about the benefits of retrieval practice increased students' long-term use of retrieval practice more than general instruction, especially among those who had actually experienced its benefits.",
+    "seconds": 3.6
+   },
+   {
+    "paper": "Kubik2020",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Retrieval practice improved long-term retention compared with restudying, and enacted retrieval further improved long-term retention beyond covert retrieval.",
+    "seconds": 3.5
+   },
+   {
+    "paper": "Kubik2021",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Retrieval and feedback practices are effective and robust tools to enhance learning and teaching, and the special issue provides insight into implementation.",
+    "seconds": 3.5
+   },
+   {
+    "paper": "Greving2020",
+    "ok": true,
+    "verified": true,
+    "direction": "negative",
+    "finding": "Restudy outperformed both adaptive and non-adaptive testing on a surprise criterial test, although the restudy advantage disappeared with increasing retention intervals.",
+    "seconds": 2.8
+   },
+   {
+    "paper": "Yusof2025",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Students who engaged in ChatGPT-assisted retrieval practice performed significantly better on final exams than those who did not, though the comparison was not against restudying.",
+    "seconds": 6.2
+   },
+   {
+    "paper": "Zhang2022",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "In this systematic review and meta-analysis, intermittent fasting produced a small but statistically significant greater reduction in body weight than continuous calorie restriction, while no significant difference was found for BMI.",
+    "seconds": 8.4
+   },
+   {
+    "paper": "Overland2018",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Both intermittent fasting and continuous energy restriction were safe and effective for weight loss in adults with type 1 diabetes and overweight or obesity, with no adverse events and unchanged hypoglycaemia rates; no between-group superiority of intermittent fasting was reported.",
+    "seconds": 6.1
+   },
+   {
+    "paper": "Lakhani2025",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "IF showed substantial short-term advantages for HbA1c, fasting glucose, and body weight, while CCR was linked to enduring metabolic enhancements such as decreased visceral fat and improved insulin sensitivity, and both approaches had limitations.",
+    "seconds": 13.0
+   },
+   {
+    "paper": "Wu2025",
+    "ok": true,
+    "verified": true,
+    "direction": "negative",
+    "finding": "In adults with overweight, obesity, or metabolic abnormalities, weight loss depended mainly on the extent of energy restriction rather than the mealtime pattern: IF regimens produced weight loss comparable to CER regimens with similar absolute energy restriction, and severe CER was the most effective regimen.",
+    "seconds": 3.9
+   },
+   {
+    "paper": "SemnaniAzad2025",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "All intermittent fasting and continuous energy restriction strategies reduced body weight versus ad-libitum diets, but only alternate day fasting showed a modest additional weight reduction benefit compared with continuous energy restriction, while other intermittent fasting diets had similar benefits.",
+    "seconds": 3.6
+   },
+   {
+    "paper": "Catenacci2025",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "In an intention-to-treat analysis, 4:3 intermittent fasting produced modestly greater weight loss than daily caloric restriction at 12 months.",
+    "seconds": 7.3
+   },
+   {
+    "paper": "Arciero2023",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Intermittent fasting and protein pacing produced greater reductions in weight, total and visceral fat mass, and desire to eat, and a greater increase in fat-free mass percent compared with caloric restriction, despite similar energy intake and physical activity.",
+    "seconds": 2.8
+   },
+   {
+    "paper": "Teong2026",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Both intermittent fasting plus time-restricted eating and calorie restriction produced greater weight loss than standard care, with no reported difference between the two active diets, although they appeared to act through distinct behavioural pathways (greater increases in dietary restraint and greater reductions in disinhibition and hunger with CR).",
+    "seconds": 4.1
+   },
+   {
+    "paper": "Kadi2008",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Testosterone enhances muscle strength and mass by promoting protein synthesis, satellite cell activation, and myonuclear accretion in human skeletal muscle.",
+    "seconds": 2.7
+   },
+   {
+    "paper": "Egner2013",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "A brief exposure to anabolic steroids produces a lasting elevation in myonuclei that enables greater muscle overload hypertrophy long after the drug is withdrawn.",
+    "seconds": 2.5
+   },
+   {
+    "paper": "Fink2017",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "AAS and other hormones have been shown to increase muscle mass and may lead to supraphysiological muscle hypertrophy, especially when different compounds are combined, whereas acute resistance-training-induced hormonal elevations do not appear directly correlated with muscle growth.",
+    "seconds": 2.4
+   },
+   {
+    "paper": "Yu2014",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Long-term AAS supplementation in strength athletes was associated with dose-dependent increases in lean leg mass and muscle fiber size, indicating improved muscle mass.",
+    "seconds": 4.9
+   },
+   {
+    "paper": "Kibble1987",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Anabolic steroids increase muscle mass and strength only in athletes who are already weight-trained and who continue intensive training while maintaining high-protein, high-calorie diets, but their use is associated with frequent and sometimes irreversible adverse effects.",
+    "seconds": 5.4
+   },
+   {
+    "paper": "Parr2018",
+    "ok": true,
+    "verified": true,
+    "direction": "not_reported",
+    "finding": "This narrative review describes that anabolic androgenic steroids and other doping agents promote muscle hypertrophy through various signalling pathways, but mechanisms of non-genomic actions, SARMs, and \u03b22-adrenergic agonists need further research; ER-\u03b2 agonists and phytoecdysteroids are promising alternatives for muscle loss and cachexia.",
+    "seconds": 13.3
+   },
+   {
+    "paper": "Hassan2023",
+    "ok": true,
+    "verified": true,
+    "direction": "negative",
+    "finding": "Nandrolone decanoate produced toxic biochemical and histopathological changes in cardiac and skeletal muscles of male albino rats, and silymarin or fenugreek seeds extract ameliorated these changes.",
+    "seconds": 6.0
+   },
+   {
+    "paper": "Gawin2026",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Emerging muscle growth-promoting agents can promote increases in lean body mass, but evidence for consistent improvements in muscle strength and physical performance remains limited, and long-term safety is insufficiently characterized.",
+    "seconds": 8.3
+   }
+  ],
+  "screen_errors": 0,
+  "seconds": 56.2,
+  "cost_usd": 0.0208
+ },
+ {
+  "model": "z-ai/glm-5.3-flash",
+  "screen": {
+   "L3": 1.0,
+   "L4": 0.5,
+   "L7": 0.5,
+   "L8": 1.0,
+   "L9": 1.0,
+   "L16": 1.0,
+   "L20": 0.5,
+   "L21": 0.5,
+   "L27": 0.7,
+   "L52": 0.7,
+   "L53": 0.5,
+   "L58": 0.5,
+   "L61": 0.5,
+   "L70": 0.5,
+   "L71": 0.5,
+   "L73": 0.7,
+   "L76": 0.5,
+   "L1": 0.5,
+   "L2": 0.5,
+   "L5": 0.5,
+   "L6": 0.5,
+   "L10": 0.5,
+   "L11": 0.5,
+   "L12": 0.5,
+   "L13": 0.5,
+   "L14": 0.5,
+   "L15": 0.5,
+   "L17": 0.5,
+   "L18": 0.5,
+   "L19": 0.5,
+   "L26": 0.0,
+   "L28": 0.5,
+   "L29": 0.0,
+   "L30": 0.0,
+   "L31": 0.0,
+   "L32": 0.0,
+   "L33": 0.0
+  },
+  "extract": [
+   {
+    "paper": "Moreira2019",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "No result reported",
+    "seconds": 2.4
+   },
+   {
+    "paper": "Goossens2013",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Words learned by retrieval practice were recalled better than words learned by additional study, but there was no difference in recognition.",
+    "seconds": 13.5
+   },
+   {
+    "paper": "Larsen2018",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Repeated retrieval of information significantly improves long-term retention compared with repeated studying, an effect attributed to memory consolidation and reconsolidation processes, and educators can apply retrieval practice principles (test format, spacing, feedback) to improve retention.",
+    "seconds": 7.7
+   },
+   {
+    "paper": "Hui2021",
+    "ok": true,
+    "verified": true,
+    "direction": "not_reported",
+    "finding": "Individual performance feedback about experienced benefits of retrieval practice increased students' appreciation and use of the strategy in the long term, whereas general instruction about the testing effect only increased use in the short term; the abstract does not report a direct test of whether retrieval practice improved long-term retention compared with restudying.",
+    "seconds": 3.7
+   },
+   {
+    "paper": "Kubik2020",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Retrieval practice enhanced long-term retention compared with restudying (a direct testing effect), and additionally enacting the recalled responses improved retention further than covert retrieval alone at both 1-week and 2-week delays.",
+    "seconds": 11.4
+   },
+   {
+    "paper": "Kubik2021",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Retrieval and feedback practices are effective and robust tools to enhance learning and teaching, and the Special Issue papers provide guidance on when, for whom, and under what conditions to implement them.",
+    "seconds": 23.0
+   },
+   {
+    "paper": "Greving2020",
+    "ok": true,
+    "verified": true,
+    "direction": "negative",
+    "finding": "Restudy outperformed both adaptive and non-adaptive retrieval practice on the criterial test, although exploratory analyses showed the superiority of restudy disappeared with increasing retention intervals, and adaptive testing outperformed non-adaptive testing when students fully read the assignments and retention intervals increased.",
+    "seconds": 9.2
+   },
+   {
+    "paper": "Yusof2025",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Students who engaged in AI-assisted retrieval practice using ChatGPT performed significantly better on their final exams than students who did not, with a Welch's t-test showing a significant difference between groups.",
+    "seconds": 2.2
+   },
+   {
+    "paper": "Zhang2022",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Intermittent fasting produced significantly greater body weight reduction than continuous calorie restriction, but there was no significant difference in BMI between the two approaches.",
+    "seconds": 2.2
+   },
+   {
+    "paper": "Overland2018",
+    "ok": true,
+    "verified": true,
+    "direction": "not_reported",
+    "finding": "Both intermittent fasting and continuous energy restriction appear safe and effective for weight loss in adults with type 1 diabetes and overweight or obesity, with no adverse events and unchanged hypoglycaemia rates; the abstract does not report a head-to-head comparison of effectiveness between the two approaches.",
+    "seconds": 5.0
+   },
+   {
+    "paper": "Lakhani2025",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "IF showed substantial short-term advantages in HbA1c, fasting glucose, and body weight, while CCR was linked to enduring metabolic enhancements, with both approaches showing constraints.",
+    "seconds": 2.1
+   },
+   {
+    "paper": "Wu2025",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Most intermittent fasting regimens induced weight loss comparable to continuous energy restriction at similar absolute energy restriction, with effectiveness depending mainly on the extent of energy restriction rather than mealtime pattern; severe CER was the most effective regimen.",
+    "seconds": 23.8
+   },
+   {
+    "paper": "SemnaniAzad2025",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "Most intermittent fasting strategies were similar to continuous energy restriction for weight loss, with alternate day fasting the only strategy showing a small additional benefit (\u22121.29 kg), mainly in shorter duration trials.",
+    "seconds": 3.1
+   },
+   {
+    "paper": "Catenacci2025",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "4:3 intermittent fasting produced modestly greater weight loss than daily caloric restriction at 12 months (2.89 kg greater reduction) when both were combined with a comprehensive behavioral weight loss program.",
+    "seconds": 6.3
+   },
+   {
+    "paper": "Arciero2023",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Intermittent fasting with protein pacing produced greater reductions in weight, total fat, and visceral fat than caloric restriction despite matched energy intake and physical activity in adults with obesity.",
+    "seconds": 3.2
+   },
+   {
+    "paper": "Teong2026",
+    "ok": true,
+    "verified": true,
+    "direction": "null",
+    "finding": "Both intermittent fasting plus time-restricted eating and calorie restriction produced greater weight loss than standard care at 2 and 6 months with no direct between-group weight-loss difference reported, while CR showed greater increases in dietary restraint and greater reductions in disinhibition and hunger, and disinhibition mediated 15% of CR's weight-loss effect.",
+    "seconds": 16.0
+   },
+   {
+    "paper": "Kadi2008",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Testosterone accentuates muscle fibre hypertrophy by enhancing protein synthesis and through satellite cell activation and myonuclear accretion, giving steroid users an unfair advantage over non-drug users.",
+    "seconds": 8.0
+   },
+   {
+    "paper": "Egner2013",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "A brief exposure to anabolic steroids in mice produced a lasting elevation of myonuclei that persisted after muscle mass returned to baseline, and these muscles grew 31% upon overload three months later while controls grew insignificantly, suggesting a cellular memory mechanism with long-lasting performance-enhancing effects.",
+    "seconds": 7.8
+   },
+   {
+    "paper": "Fink2017",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Supplementation with AAS and other hormones might lead to supraphysiological muscle hypertrophy, especially when different compounds are combined.",
+    "seconds": 6.0
+   },
+   {
+    "paper": "Yu2014",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Long-term AAS supplementation led to dose-dependent increases in lean leg mass, muscle fiber size and capillary/myonuclei density with improved muscle strength, suggesting sustained morphological changes that enhance physical performance.",
+    "seconds": 3.9
+   },
+   {
+    "paper": "Kibble1987",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "Anabolic steroids can increase muscle mass and strength, but only in athletes who are already weight-trained and who continue intensive training while maintaining high-protein, high-calorie diets; however, frequent and sometimes irreversible adverse effects (hepatic, endocrine, cardiovascular, behavioral) temper these benefits.",
+    "seconds": 10.3
+   },
+   {
+    "paper": "Parr2018",
+    "ok": true,
+    "verified": true,
+    "direction": "positive",
+    "finding": "This narrative review concludes that several classes of doping agents promote muscle hypertrophy through distinct signalling mechanisms \u2014 with steroid genomic pathways well characterised \u2014 and identifies ER-\u03b2 agonists (e.g., phytoecdysteroids) as a promising anabolic alternative that may avoid the androgenic side effects of AAS.",
+    "seconds": 21.1
+   },
+   {
+    "paper": "Hassan2023",
+    "ok": true,
+    "verified": true,
+    "direction": "negative",
+    "finding": "Nandrolone decanoate caused toxic effects on cardiac and skeletal muscles of rats, including degenerative changes and necrosis, rather than beneficial muscle improvement, with silymarin and fenugreek seeds extract partially ameliorating these effects.",
+    "seconds": 3.7
+   },
+   {
+    "paper": "Gawin2026",
+    "ok": true,
+    "verified": true,
+    "direction": "mixed",
+    "finding": "These compounds can increase lean body mass, but evidence of consistent improvements in muscle strength and physical performance is limited and safety risks remain insufficiently characterized.",
+    "seconds": 1.8
+   }
+  ],
+  "screen_errors": 0,
+  "seconds": 89.0,
+  "cost_usd": 0.018
+ }
+]

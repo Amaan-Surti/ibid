@@ -1,0 +1,107 @@
+/* Ibid — design tokens.
+   The world: a researcher's marked-up printout. Light: white paper and
+   graphite ink under a paper spine ruled in ink. Dark: the printout read at
+   night, a black spine and the wordmark as a word marked in highlighter.
+   In both, highlighter inks only ever mean evidence state, and text on a
+   highlighter is always dark (--on-hl). */
+
+:root {
+  color-scheme: light;
+  --on-hl: #161616;             /* text on any highlighter ink, in every theme */
+  --scrim: rgba(22, 22, 22, 0.35);
+
+  /* Paper and ink */
+  --paper: #ffffff;
+  --paper-sunk: #f5f5f2;        /* table heads, wells */
+  --paper-hover: #fafaf7;
+  --ink: #161616;
+  --ink-2: #474b52;             /* secondary text — 8.6:1 on paper */
+  --ink-3: #686d75;             /* tertiary text — 5.2:1 on paper */
+  --rule: #e1e2df;
+  --rule-strong: #c9cbc7;
+  --ink-hover: #333333;         /* primary button hover */
+  --custom-col: #fcfcfa;        /* user-added table columns */
+  --custom-col-head: #efefe9;
+
+  /* The spine (top bar): paper, ruled in ink */
+  --spine: #ffffff;
+  --spine-ink: #161616;
+  --spine-ink-2: #474b52;
+  --spine-rule: #efefe9;        /* hover fill */
+  --spine-edge: #161616;        /* the 2px rule under the spine */
+  --switch-thumb: #161616;
+  --switch-on: #ffffff;
+
+  /* Highlighter inks — evidence states, never decoration */
+  --hl-support: #ffe94d;        /* yellow: the sentence that supports the value */
+  --hl-limit: #ff9fcd;          /* pink: limits or contradicts */
+  --hl-verified: #8fe6b1;       /* green: found verbatim in the source */
+  --hl-select: #aedcff;         /* blue: what you are looking at */
+
+  /* Ink versions of the states, for text and icons on paper */
+  --ok-ink: #17643b;            /* 6.9:1 */
+  --limit-ink: #9c1452;         /* 7.4:1 */
+  --fail-ink: #b3261e;          /* 6.1:1 */
+  --wait-ink: #7a5b00;          /* 6.3:1 */
+  --warn-rule: #d9b44a;
+  --warn-ground: #fffbea;
+
+  /* Type */
+  --font-ui: "Atkinson Hyperlegible", system-ui, sans-serif;
+  --font-source: "Source Serif 4", Georgia, serif;
+  --font-data: "Atkinson Hyperlegible Mono", ui-monospace, monospace;
+
+  --text-xs: 0.75rem;     /* 12 */
+  --text-sm: 0.8125rem;   /* 13 */
+  --text-md: 0.875rem;    /* 14 — UI body */
+  --text-lg: 1rem;        /* 16 — source text */
+  --text-xl: 1.25rem;     /* 20 */
+  --text-2xl: 1.75rem;    /* 28 */
+  --text-3xl: 2.5rem;     /* 40 */
+
+  /* Space — 4px grid */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 20px;
+  --s6: 24px; --s8: 32px; --s10: 40px; --s12: 48px; --s16: 64px;
+
+  --radius: 2px;
+  --row: 36px;
+  --spine-h: 52px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --sweep: 280ms;
+}
+
+/* Dark: the same printout under a desk lamp. Paper becomes near-black,
+   ink becomes warm off-white, the spine goes black and the state inks are
+   lifted to stay readable. Highlighter inks keep their hue and their meaning. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --scrim: rgba(0, 0, 0, 0.55);
+
+  --paper: #121212;
+  --paper-sunk: #1a1a1a;
+  --paper-hover: #1e1e1e;
+  --ink: #ecece8;
+  --ink-2: #b9bbb6;             /* 9.8:1 on paper */
+  --ink-3: #90939a;             /* 5.9:1 on paper */
+  --rule: #2a2b2d;
+  --rule-strong: #3f4144;
+  --ink-hover: #d4d4cf;
+  --custom-col: #171717;
+  --custom-col-head: #232323;
+
+  --spine: #0a0a0a;
+  --spine-ink: #f3f3ef;
+  --spine-ink-2: #b4b6b1;
+  --spine-rule: #26272a;
+  --spine-edge: #2a2b2d;
+  --switch-thumb: #ffe94d;
+  --switch-on: #161616;
+
+  --ok-ink: #63d297;
+  --limit-ink: #ff8ec8;
+  --fail-ink: #ff7b72;
+  --wait-ink: #e8c65a;
+  --warn-rule: #6d5a1c;
+  --warn-ground: #221d0c;
+}

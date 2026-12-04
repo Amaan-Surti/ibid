@@ -1,0 +1,9 @@
+**/node_modules
+**/__pycache__
+frontend/dist
+backend/data
+backend/.env
+backend/eval/results
+.impeccable
+*.md
+!README.md

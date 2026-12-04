@@ -1,0 +1,19 @@
+# secrets and local data
+.env
+!.env.example
+backend/data/
+*.db
+# build / deps
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+venv/
+# private notes (not for the public repo)
+IBID-VIVA-GUIDE.md
+project_insights.md
+*architecture (1).md
+backend/eval/results/partial.json
+.impeccable/
+frontend/.impeccable/

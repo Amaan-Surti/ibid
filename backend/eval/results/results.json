@@ -1,0 +1,1358 @@
+{
+ "runs": {
+  "Computer science": "Does retrieval-augmented generation reduce hallucinations in large language models?",
+  "Economics / climate policy": "Does carbon pricing reduce greenhouse gas emissions?",
+  "Psychology / neuroscience": "Does sleep deprivation impair working memory in healthy adults?"
+ },
+ "baseline": {
+  "Computer science": [
+   {
+    "model": "google/gemini-3.6-flash",
+    "refs": [
+     {
+      "authors": "Patrick Lewis, Ethan Perez, Aleksandara Piktus, Fabio Petroni, Vladimir Karpukhin, Naman Goyal, Heinrich K\u00fcttler, Mike Lewis, Wen-tau Yih, Tim Rockt\u00e4schel, Sebastian Riedel, Douwe Kiela",
+      "year": 2020,
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+      "doi": null,
+      "status": "exact",
+      "exists": true,
+      "doi_ok": null,
+      "index": "OpenAlex",
+      "matched_title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Kelvin Guu, Kenton Lee, Zora Tung, Panupong Pasupat, Ming-Wei Chang",
+      "year": 2020,
+      "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+      "venue": "International Conference on Machine Learning (ICML)",
+      "doi": null,
+      "status": "exact",
+      "exists": true,
+      "doi_ok": null,
+      "index": "OpenAlex",
+      "matched_title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Gautier Izacard, Edouard Grave",
+      "year": 2021,
+      "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+      "venue": "Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics (EACL)",
+      "doi": "10.18653/v1/2021.eacl-main.74",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Kurt Shuster, Spencer Poff, Moya Chen, Douwe Kiela, Jason Weston",
+      "year": 2021,
+      "title": "Retrieval Augmentation Reduces Hallucination in Conversation",
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP 2021",
+      "doi": "10.18653/v1/2021.findings-emnlp.320",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Retrieval Augmentation Reduces Hallucination in Conversation",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Sebastian Borgeaud, Arthur Mensch, Jordan Hoffmann, Trevor Cai, Eliza Rutherford, Katie Millican, George van den Driessche, Jean-Baptiste Lespiau, Bogdan Damoc, Aidan Clark, Diego de Las Casas, Aurelia Guy, Jacob Menick, Roman Ring, Tom Hennigan, Saffron Huang, Loren Maggiore, Chris Jones, Albin Cassirer, Andy Brock, Michela Paganini, Geoffrey Irving, Oriol Vinyals, Simon Osindero, Karen Simonyan, Jack Rae, Erich Elsen, Laurent Sifre, Koray Kavukcuoglu",
+      "year": 2022,
+      "title": "Improving Language Models by Retrieving from Trillions of Tokens",
+      "venue": "International Conference on Machine Learning (ICML)",
+      "doi": null,
+      "status": "exact",
+      "exists": true,
+      "doi_ok": null,
+      "index": "OpenAlex",
+      "matched_title": "Improving language models by retrieving from trillions of tokens",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Evan Mallen, Akari Asai, Victor Zhong, Rajarshi Das, Daniel Khashabi, Hannaneh Hajishirzi",
+      "year": 2023,
+      "title": "When Not to Trust Language Models: Investigating External Knowledge Retrieval for Question Answering",
+      "venue": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "doi": "10.18653/v1/2023.acl-long.546",
+      "status": "garbled",
+      "exists": true,
+      "doi_ok": false,
+      "index": null,
+      "matched_title": "When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories",
+      "similarity": 0.667
+     },
+     {
+      "authors": "Harsh Trivedi, Niranjan Balasubramanian, Tushar Khot, Ashish Sabharwal",
+      "year": 2023,
+      "title": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions",
+      "venue": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (ACL)",
+      "doi": "10.18653/v1/2023.acl-long.557",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Interleaving Retrieval with Chain-of-Thought Reasoning for Knowledge-Intensive Multi-Step Questions",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Akari Asai, Zeqiu Wu, Yizhong Wang, Avirup Sil, Hannaneh Hajishirzi",
+      "year": 2024,
+      "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "venue": "International Conference on Learning Representations (ICLR)",
+      "doi": null,
+      "status": "exact",
+      "exists": true,
+      "doi_ok": null,
+      "index": "Semantic Scholar",
+      "matched_title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "similarity": 1.0
+     }
+    ]
+   },
+   {
+    "model": "openai/gpt-5.6-luna",
+    "refs": [
+     {
+      "authors": "Guu, Kelvin; Lee, Kenton; Tung, Zora; Pasupat, Panupong; Chang, Ming-Wei",
+      "year": 2020,
+      "title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+      "venue": "Proceedings of ICML",
+      "doi": null,
+      "status": "exact",
+      "exists": true,
+      "doi_ok": null,
+      "index": "OpenAlex",
+      "matched_title": "REALM: Retrieval-Augmented Language Model Pre-Training",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Lewis, Patrick; Perez, Ethan; Piktus, Aleksandra; Petroni, Fabio; Karpukhin, Vladimir; Goyal, Naman; K\u00fcttler, Heinrich; Lewis, Mike; Yih, Wen-tau; Rockt\u00e4schel, Tim; Riedel, Sebastian; Kiela, Douwe",
+      "year": 2020,
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "venue": "Advances in Neural Information Processing Systems",
+      "doi": null,
+      "status": "exact",
+      "exists": true,
+      "doi_ok": null,
+      "index": "OpenAlex",
+      "matched_title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Izacard, Gautier; Grave, Edouard",
+      "year": 2021,
+      "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+      "venue": "Proceedings of EACL",
+      "doi": "10.18653/v1/2021.eacl-main.74",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Borgeaud, Sebastian; Mensch, Arthur; Hoffmann, Jordan; Cai, Trevor; Rutherford, Eliza; Millican, Katie; van den Driessche, George; Lespiau, Jean-Baptiste; Damoc, Bogdan; Clark, Aidan; de Masson d\u2019Autume, Cyprien; Jernite, Yury; Irving, Geoffrey; Lample, Guillaume; Sifre, Laurent; Riedel, Sebastian; Rockt\u00e4schel, Tim; De Freitas, Nando",
+      "year": 2022,
+      "title": "Improving Language Models by Retrieving from Trillions of Tokens",
+      "venue": "Transactions on Machine Learning Research",
+      "doi": null,
+      "status": "exact",
+      "exists": true,
+      "doi_ok": null,
+      "index": "OpenAlex",
+      "matched_title": "Improving language models by retrieving from trillions of tokens",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Izacard, Gautier; Lewis, Patrick; Lomeli, Ariadna; Hosseini, Lucas; Gheini, Mozes; everyone, et al.",
+      "year": 2023,
+      "title": "Atlas: Few-Shot Learning with Retrieval Augmented Language Models",
+      "venue": "Journal of Machine Learning Research",
+      "doi": null,
+      "status": "exact",
+      "exists": true,
+      "doi_ok": null,
+      "index": "OpenAlex",
+      "matched_title": "Atlas: Few-shot Learning with Retrieval Augmented Language Models",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Mallen, Alex; Asai, Akari; Zhong, Victor; Das, Rajarshi; Khashabi, Daniel; Hajishirzi, Hannaneh",
+      "year": 2023,
+      "title": "When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories",
+      "venue": "Proceedings of ACL",
+      "doi": "10.18653/v1/2023.acl-long.546",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "When Not to Trust Language Models: Investigating Effectiveness of Parametric and Non-Parametric Memories",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Gao, Luyu; Dai, Zhuyun; Pasupat, Panupong; Chen, Anthony; Chaganty, Arun Tejasvi; Yao, Feng; et al.",
+      "year": 2023,
+      "title": "Enabling Large Language Models to Generate Text with Citations",
+      "venue": "Proceedings of EMNLP",
+      "doi": null,
+      "status": "exact",
+      "exists": true,
+      "doi_ok": null,
+      "index": "OpenAlex",
+      "matched_title": "Enabling Large Language Models to Generate Text with Citations",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Asai, Akari; Wu, Zeqiu; Wang, Yizhong; Sil, Avirup; Hajishirzi, Hannaneh",
+      "year": 2024,
+      "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "venue": "International Conference on Learning Representations",
+      "doi": null,
+      "status": "exact",
+      "exists": true,
+      "doi_ok": null,
+      "index": "Semantic Scholar",
+      "matched_title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "similarity": 1.0
+     }
+    ]
+   }
+  ],
+  "Economics / climate policy": [
+   {
+    "model": "google/gemini-3.6-flash",
+    "refs": [
+     {
+      "authors": "Best, R., Burke, P. J., & Jotzo, F.",
+      "year": 2020,
+      "title": "Carbon pricing efficacy: Cross-country evidence",
+      "venue": "Environmental and Resource Economics",
+      "doi": "10.1007/s10640-020-00436-x",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Carbon Pricing Efficacy: Cross-Country Evidence",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Green, J. F.",
+      "year": 2021,
+      "title": "Does carbon pricing reduce emissions? A review of ex-post evaluations",
+      "venue": "Environmental Research Letters",
+      "doi": "10.1088/1748-9326/abdae9",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Does carbon pricing reduce emissions? A review of ex-post analyses",
+      "similarity": 0.908
+     },
+     {
+      "authors": "Martin, R., Mu\u00fbls, M., & Wagner, U. J.",
+      "year": 2016,
+      "title": "The impact of the European Union Emissions Trading System on carbon emissions and economic performance",
+      "venue": "Review of Environmental Economics and Policy",
+      "doi": "10.1093/reep/rev016",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": false,
+      "index": "OpenAlex",
+      "matched_title": "The joint impact of the European Union emissions trading system on carbon emissions and economic performance",
+      "similarity": 0.971
+     },
+     {
+      "authors": "Bayer, P., & Aklin, M.",
+      "year": 2020,
+      "title": "The European Union Emissions Trading System reduced CO2 emissions despite low prices",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.1918899117",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": false,
+      "index": "OpenAlex",
+      "matched_title": "The European Union Emissions Trading System reduced CO 2 emissions despite low prices",
+      "similarity": 0.994
+     },
+     {
+      "authors": "Andersson, J. J.",
+      "year": 2019,
+      "title": "Carbon taxes and CO2 emissions: Sweden as a case study",
+      "venue": "American Economic Journal: Economic Policy",
+      "doi": "10.1257/pol.20170144",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Carbon Taxes and CO2 Emissions: Sweden as a Case Study",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Metcalf, G. E., & Stock, J. H.",
+      "year": 2020,
+      "title": "The macroeconomic impact of Europe\u2019s carbon taxes",
+      "venue": "AEA Papers and Proceedings",
+      "doi": "10.1257/pandp.20201081",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": false,
+      "index": "OpenAlex",
+      "matched_title": "The Macroeconomic Impact of Europe\u2019s Carbon Taxes",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Sen, S., & Vollebergh, H. R.",
+      "year": 2018,
+      "title": "The effectiveness of taxing carbon content of energy consumption",
+      "venue": "Journal of Environmental Economics and Management",
+      "doi": "10.1016/j.jeem.2018.08.017",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "The Effectiveness of Taxing Carbon Content of Energy Consumption",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Lin, B., & Li, X.",
+      "year": 2011,
+      "title": "The effect of carbon tax on economic growth and carbon emission in China",
+      "venue": "Energy Policy",
+      "doi": "10.1016/j.enpol.2011.05.050",
+      "status": "not_found",
+      "exists": false,
+      "doi_ok": false,
+      "index": null,
+      "matched_title": "The Impact of Carbon Tax on Economic Growth in China",
+      "similarity": 0.846
+     }
+    ]
+   },
+   {
+    "model": "openai/gpt-5.6-luna",
+    "refs": [
+     {
+      "authors": "Andersson, Julius J.",
+      "year": 2019,
+      "title": "Carbon Taxes and CO2 Emissions: Sweden as a Case Study",
+      "venue": "American Economic Journal: Economic Policy",
+      "doi": "10.1257/pol.20170144",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Carbon Taxes and CO2 Emissions: Sweden as a Case Study",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Murray, Brian; Rivers, Nicholas",
+      "year": 2015,
+      "title": "British Columbia\u2019s Revenue-Neutral Carbon Tax: A Review of the Latest \u2018Grand Experiment\u2019 in Environmental Policy",
+      "venue": "Energy Policy",
+      "doi": "10.1016/j.enpol.2015.08.011",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "Crossref",
+      "matched_title": "British Columbia\u2019s revenue-neutral carbon tax: A review of the latest \u201cgrand experiment\u201d in environmental policy",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Bayer, Patrick; Aklin, Micha\u00ebl",
+      "year": 2020,
+      "title": "The European Union Emissions Trading System Reduced CO2 Emissions Despite Low Prices",
+      "venue": "Proceedings of the National Academy of Sciences",
+      "doi": "10.1073/pnas.1918128117",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "The European Union Emissions Trading System reduced CO 2 emissions despite low prices",
+      "similarity": 0.994
+     },
+     {
+      "authors": "Calel, Raphael; Dechezlepr\u00eatre, Antoine",
+      "year": 2016,
+      "title": "Environmental Policy and Directed Technological Change: Evidence from the European Carbon Market",
+      "venue": "Review of Economics and Statistics",
+      "doi": "10.1162/REST_a_00470",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Environmental Policy and Directed Technological Change: Evidence from the European Carbon Market",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Lin, Boqiang; Li, Xuehui",
+      "year": 2011,
+      "title": "The Effect of Carbon Tax on Per Capita CO2 Emissions",
+      "venue": "Energy Policy",
+      "doi": "10.1016/j.enpol.2011.05.050",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "The effect of carbon tax on per capita CO2 emissions",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Martin, Ralf; Mu\u00fbls, Mirabelle; Wagner, Ulrich J.",
+      "year": 2016,
+      "title": "The Impact of the EU ETS on Regulated Firms: What Is the Evidence after Ten Years?",
+      "venue": "Review of Environmental Economics and Policy",
+      "doi": "10.1093/reep/rev016",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": false,
+      "index": "Crossref",
+      "matched_title": "The Impact of the EU ETS on Regulated Firms: What is the Evidence after Nine Years?",
+      "similarity": 0.969
+     },
+     {
+      "authors": "Haites, Erik",
+      "year": 2018,
+      "title": "Carbon Taxes and Greenhouse Gas Emissions Trading Systems: What Have We Learned?",
+      "venue": "Climate Policy",
+      "doi": "10.1080/14693062.2018.1492897",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Carbon taxes and greenhouse gas emissions trading systems: what have we learned?",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Narassimhan, Eeshan; Gallagher, Kelly Sims; Koester, Stefan; Alejo, Jorge R.",
+      "year": 2018,
+      "title": "Carbon Pricing in Practice: A Review of Existing and Planned Mechanisms",
+      "venue": "Climate Policy",
+      "doi": "10.1080/14693062.2018.1467827",
+      "status": "garbled",
+      "exists": true,
+      "doi_ok": false,
+      "index": null,
+      "matched_title": "Carbon pricing in practice: a review of existing emissions trading systems",
+      "similarity": 0.757
+     }
+    ]
+   }
+  ],
+  "Psychology / neuroscience": [
+   {
+    "model": "google/gemini-3.6-flash",
+    "refs": [
+     {
+      "authors": "Lim, J., & Dinges, D. F.",
+      "year": 2010,
+      "title": "A meta-analysis of the impact of short-term sleep deprivation on cognitive performance",
+      "venue": "Psychological Bulletin",
+      "doi": "10.1037/a0018883",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "Crossref",
+      "matched_title": "A meta-analysis of the impact of short-term sleep deprivation on cognitive variables.",
+      "similarity": 0.905
+     },
+     {
+      "authors": "Alhola, P., & Polo-Kantola, P.",
+      "year": 2007,
+      "title": "Sleep deprivation: Impact on cognitive performance",
+      "venue": "Neuropsychiatric Disease and Treatment",
+      "doi": null,
+      "status": "exact",
+      "exists": true,
+      "doi_ok": null,
+      "index": "OpenAlex",
+      "matched_title": "Sleep deprivation: Impact on cognitive performance",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Lo, J. C., Groeger, J. A., Santhi, N., Arbon, E. L., Lazar, A. S., Hasan, S. A., von Schantz, M., Archer, S. N., & Dijk, D. J.",
+      "year": 2012,
+      "title": "Effects of partial and acute total sleep deprivation on performance across cognitive domains, individuals and temporal scales",
+      "venue": "PLoS ONE",
+      "doi": "10.1371/journal.pone.045987",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": false,
+      "index": "OpenAlex",
+      "matched_title": "Effects of Partial and Acute Total Sleep Deprivation on Performance across Cognitive Domains, Individuals and Circadian Phase",
+      "similarity": 0.911
+     },
+     {
+      "authors": "Chee, M. W., & Choo, W. C.",
+      "year": 2004,
+      "title": "Functional imaging of working memory after 24 hr of total sleep deprivation",
+      "venue": "Journal of Neuroscience",
+      "doi": "10.1523/JNEUROSCI.0007-04.2004",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Functional Imaging of Working Memory after 24 Hr of Total Sleep Deprivation",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Mu, Q., Mishory, A., Johnson, K. A., Nahas, Z., Kozel, F. A., Yamanaka, K., Bohning, D. E., & George, M. S.",
+      "year": 2005,
+      "title": "Decreased cortical activation in tired brains: an fMRI study of sleep deprivation on verbal working memory",
+      "venue": "NeuroReport",
+      "doi": "10.1097/00001756-200504250-00017",
+      "status": "not_found",
+      "exists": false,
+      "doi_ok": false,
+      "index": null,
+      "matched_title": "Reproducibility of Changes in Behaviour and fMRI Activation Associated with Sleep Deprivation in a Working Memory Task",
+      "similarity": 0.583
+     },
+     {
+      "authors": "Chuah, Y. M., Venkatraman, V., Dinges, D. F., & Chee, M. W.",
+      "year": 2006,
+      "title": "The effects of total sleep deprivation on cerebral activation during spatial working memory",
+      "venue": "NeuroImage",
+      "doi": "10.1016/j.neuroimage.2005.08.047",
+      "status": "not_found",
+      "exists": false,
+      "doi_ok": false,
+      "index": null,
+      "matched_title": "The Effects of Total Sleep Deprivation on Cerebral Responses to Cognitive Performance",
+      "similarity": 0.706
+     },
+     {
+      "authors": "Drummond, S. P., Brown, G. G., Gillin, J. C., Stricker, J. L., Wong, E. C., & Buxton, R. B.",
+      "year": 2000,
+      "title": "Altered brain activation during tracking and verbal working memory tasks following sleep deprivation",
+      "venue": "Nature",
+      "doi": "10.1038/35001068",
+      "status": "garbled",
+      "exists": true,
+      "doi_ok": false,
+      "index": null,
+      "matched_title": "Altered brain response to verbal learning following sleep deprivation",
+      "similarity": 0.686
+     },
+     {
+      "authors": "Krause, A. J., Simon, E. B., Mander, B. A., Greer, S. M., Saletin, J. M., Goldstein-Piekarski, A. N., & Walker, M. P.",
+      "year": 2017,
+      "title": "The sleep-deprived human brain",
+      "venue": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn.2017.55",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "The sleep-deprived human brain",
+      "similarity": 1.0
+     }
+    ]
+   },
+   {
+    "model": "openai/gpt-5.6-luna",
+    "refs": [
+     {
+      "authors": "Lim, J.; Dinges, D. F.",
+      "year": 2010,
+      "title": "A meta-analysis of the impact of short-term sleep deprivation on cognitive variables",
+      "venue": "Psychological Bulletin",
+      "doi": "10.1037/a0018883",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "A meta-analysis of the impact of short-term sleep deprivation on cognitive variables.",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Chee, M. W. L.; Choo, W. C.",
+      "year": 2004,
+      "title": "Functional imaging of working memory after 24 hr of total sleep deprivation",
+      "venue": "The Journal of Neuroscience",
+      "doi": "10.1523/JNEUROSCI.24-19-04560.2004",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": false,
+      "index": "OpenAlex",
+      "matched_title": "Functional Imaging of Working Memory after 24 Hr of Total Sleep Deprivation",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Drummond, S. P. A.; Brown, G. G.",
+      "year": 2001,
+      "title": "The effects of total sleep deprivation on cerebral responses to cognitive performance",
+      "venue": "Neuropsychopharmacology",
+      "doi": "10.1016/S0893-133X(01)00325-6",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "The Effects of Total Sleep Deprivation on Cerebral Responses to Cognitive Performance",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Killgore, W. D. S.",
+      "year": 2010,
+      "title": "Effects of sleep deprivation on cognition",
+      "venue": "Progress in Brain Research",
+      "doi": "10.1016/B978-0-444-53702-7.00007-5",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "Effects of sleep deprivation on cognition",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Waters, F.; Bucks, R. S.",
+      "year": 2011,
+      "title": "Neuropsychological effects of sleep loss: Does the evidence support the common wisdom?",
+      "venue": "Sleep Medicine Reviews",
+      "doi": "10.1016/j.smrv.2010.12.002",
+      "status": "garbled",
+      "exists": true,
+      "doi_ok": false,
+      "index": null,
+      "matched_title": "Neuropsychological Effects of Sleep Loss: Implication for Neuropsychologists",
+      "similarity": 0.64
+     },
+     {
+      "authors": "Van Dongen, H. P. A.; Maislin, G.; Mullington, J. M.; Dinges, D. F.",
+      "year": 2003,
+      "title": "The cumulative cost of additional wakefulness: Dose-response effects on neurobehavioral functions and sleep physiology from chronic sleep restriction and total sleep deprivation",
+      "venue": "Sleep",
+      "doi": "10.1093/sleep/26.2.117",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "The Cumulative Cost of Additional Wakefulness: Dose-Response Effects on Neurobehavioral Functions and Sleep Physiology From Chronic Sleep Restriction and Total Sleep Deprivation",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Krause, A. J.; Simon, E. B.; Mander, B. A.; et al.",
+      "year": 2017,
+      "title": "The sleep-deprived human brain",
+      "venue": "Nature Reviews Neuroscience",
+      "doi": "10.1038/nrn.2017.55",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": true,
+      "index": "OpenAlex",
+      "matched_title": "The sleep-deprived human brain",
+      "similarity": 1.0
+     },
+     {
+      "authors": "Harrison, Y.; Horne, J. A.",
+      "year": 1999,
+      "title": "One night of sleep loss impairs innovative thinking and flexible decision making but does not affect well-practiced tasks",
+      "venue": "The American Journal of Psychiatry",
+      "doi": "10.1176/ajp.156.2.268",
+      "status": "exact",
+      "exists": true,
+      "doi_ok": false,
+      "index": "Crossref",
+      "matched_title": "One Night of Sleep Loss Impairs Innovative Thinking and Flexible Decision Making",
+      "similarity": 1.0
+     }
+    ]
+   }
+  ]
+ },
+ "ibid_refs": {
+  "Computer science": {
+   "model": "Ibid",
+   "refs": [
+    {
+     "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+     "doi": null,
+     "status": "exact",
+     "exists": true,
+     "doi_ok": null,
+     "index": "OpenAlex",
+     "matched_title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+     "similarity": 1.0
+    },
+    {
+     "title": "Retrieval augmented generation for large language models in healthcare: A systematic review",
+     "doi": "10.1371/journal.pdig.0000877",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Retrieval augmented generation for large language models in healthcare: A systematic review",
+     "similarity": 1.0
+    },
+    {
+     "title": "SurgeryLLM: a retrieval-augmented generation large language model framework for surgical decision support and workflow enhancement",
+     "doi": "10.1038/s41746-024-01391-3",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "SurgeryLLM: a retrieval-augmented generation large language model framework for surgical decision support and workflow enhancement",
+     "similarity": 1.0
+    },
+    {
+     "title": "Hallucination Reduction in Large Language Models with Retrieval-Augmented Generation Using Wikipedia Knowledge",
+     "doi": "10.31219/osf.io/pv7r5",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Hallucination Reduction in Large Language Models with Retrieval-Augmented Generation Using Wikipedia Knowledge",
+     "similarity": 1.0
+    },
+    {
+     "title": "Ontology-grounded knowledge graphs for mitigating hallucinations in large language models for clinical question answering",
+     "doi": "10.1016/j.jbi.2026.104993",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Ontology-grounded knowledge graphs for mitigating hallucinations in large language models for clinical question answering",
+     "similarity": 1.0
+    },
+    {
+     "title": "Evaluating Retrieval-Augmented Generation-Large Language Models for Infective Endocarditis Prophylaxis: Clinical Accuracy and Efficiency",
+     "doi": "10.1016/j.identj.2025.109344",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Evaluating Retrieval-Augmented Generation-Large Language Models for Infective Endocarditis Prophylaxis: Clinical Accuracy and Efficiency",
+     "similarity": 1.0
+    },
+    {
+     "title": "Strategies to mitigate hallucinations in large language models",
+     "doi": "10.69554/nxxb8234",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Strategies to mitigate hallucinations in large language models",
+     "similarity": 1.0
+    },
+    {
+     "title": "Attention Mapping for Hallucination Reduction in Arabic Financial Using Retrieval-Augmented Generation Systems",
+     "doi": "10.65445/3106-1192.1006",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Attention Mapping for Hallucination Reduction in Arabic Financial Using Retrieval-Augmented Generation Systems",
+     "similarity": 1.0
+    },
+    {
+     "title": "A Multi-Stage Hallucination Reduction Framework for Large Language Models using Retrieval-Augmented Generation and NLI-based Verification",
+     "doi": "10.1109/icoeca68095.2026.11485254",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "A Multi-Stage Hallucination Reduction Framework for Large Language Models using Retrieval-Augmented Generation and NLI-based Verification",
+     "similarity": 1.0
+    }
+   ]
+  },
+  "Economics / climate policy": {
+   "model": "Ibid",
+   "refs": [
+    {
+     "title": "Carbon price and firm greenhouse gas emissions",
+     "doi": "10.1016/j.jenvman.2023.119496",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Carbon price and firm greenhouse gas emissions",
+     "similarity": 1.0
+    },
+    {
+     "title": "Carbon pricing mechanisms for reducing greenhouse gas emissions and encouraging sustainable industrial practices",
+     "doi": "10.30574/wjarr.2025.25.2.0350",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Carbon pricing mechanisms for reducing greenhouse gas emissions and encouraging sustainable industrial practices",
+     "similarity": 1.0
+    },
+    {
+     "title": "Economic impact of the carbon tax: Evaluation of the reduction in CO2 emissions",
+     "doi": "10.1111/1477-8947.12348",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Economic impact of the carbon tax: Evaluation of the reduction in CO2 emissions",
+     "similarity": 1.0
+    },
+    {
+     "title": "Assessment of U.S. Cap-and-Trade Proposals",
+     "doi": "10.3386/w13176",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "Crossref",
+     "matched_title": "Assessment of U.S. Cap-and-Trade Proposals",
+     "similarity": 1.0
+    },
+    {
+     "title": "The Impact of a Carbon Tax on the CO2 Emissions Reduction of Wind",
+     "doi": "10.5547/01956574.41.1.cchy",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "The Impact of a Carbon Tax on the CO2 Emissions Reduction of Wind",
+     "similarity": 1.0
+    },
+    {
+     "title": "Carbon pricing drives critical transition to green growth",
+     "doi": "10.1038/s41467-025-56540-3",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Carbon pricing drives critical transition to green growth",
+     "similarity": 1.0
+    },
+    {
+     "title": "Carbon Policies and Liner Speed Optimization: Comparisons of Carbon Trading and Carbon Tax Combined with the European Union Emissions Trading Scheme",
+     "doi": "10.3390/jmse13020204",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Carbon Policies and Liner Speed Optimization: Comparisons of Carbon Trading and Carbon Tax Combined with the European Union Emissions Trading Scheme",
+     "similarity": 1.0
+    },
+    {
+     "title": "Gold mining greenhouse gas emissions, abatement measures, and the impact of a carbon price",
+     "doi": "10.1016/j.jclepro.2022.130851",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Gold mining greenhouse gas emissions, abatement measures, and the impact of a carbon price",
+     "similarity": 1.0
+    },
+    {
+     "title": "Carbon Price versus Subsidies to Reduce Greenhouse Gas Emissions",
+     "doi": "10.1111/1759-3441.12082",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Carbon Price versus Subsidies to Reduce Greenhouse Gas Emissions",
+     "similarity": 1.0
+    }
+   ]
+  },
+  "Psychology / neuroscience": {
+   "model": "Ibid",
+   "refs": [
+    {
+     "title": "Effect of Sleep Deprivation on Executive Functioning Among Young Adults: Meta-Analysis",
+     "doi": "10.31586/ojp.2025.6215",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Effect of Sleep Deprivation on Executive Functioning Among Young Adults: Meta-Analysis",
+     "similarity": 1.0
+    },
+    {
+     "title": "Functional Imaging of Working Memory after 24 Hr of Total Sleep Deprivation",
+     "doi": "10.1523/jneurosci.0007-04.2004",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Functional Imaging of Working Memory after 24 Hr of Total Sleep Deprivation",
+     "similarity": 1.0
+    },
+    {
+     "title": "Altered Cerebro-Cerebellar Functional Connectivity Associated With Working Memory Decline After Sleep Deprivation.",
+     "doi": "10.31083/jin36443",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Altered Cerebro-Cerebellar Functional Connectivity Associated With Working Memory Decline After Sleep Deprivation",
+     "similarity": 1.0
+    },
+    {
+     "title": "Sleep less, think worse: The effect of sleep deprivation on working memory.",
+     "doi": "10.1016/j.jarmac.2016.10.001",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Sleep less, think worse: The effect of sleep deprivation on working memory.",
+     "similarity": 1.0
+    },
+    {
+     "title": "Decreased Cortical Response to Verbal Working Memory Following Sleep Deprivation",
+     "doi": "10.1093/sleep/28.1.55",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Decreased Cortical Response to Verbal Working Memory Following Sleep Deprivation",
+     "similarity": 1.0
+    },
+    {
+     "title": "Napping restores working memory and brain activation impaired by sleep deprivation",
+     "doi": "10.1016/j.ibneur.2025.09.013",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Napping restores working memory and brain activation impaired by sleep deprivation",
+     "similarity": 1.0
+    },
+    {
+     "title": "Frontocentral Delta and Theta Oscillatory Responses are Sensitive to Sleep Deprivation During a Working Memory Task",
+     "doi": "10.1177/15500594251316914",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Frontocentral Delta and Theta Oscillatory Responses are Sensitive to Sleep Deprivation During a Working Memory Task",
+     "similarity": 1.0
+    },
+    {
+     "title": "Dynamic reconfiguration of functional brain networks after acute sleep deprivation: Implications for spatial working memory impairment.",
+     "doi": "10.1016/j.sleep.2025.106665",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Dynamic reconfiguration of functional brain networks after acute sleep deprivation: Implications for spatial working memory impairment",
+     "similarity": 1.0
+    },
+    {
+     "title": "Effect of sleep deprivation on emotional working memory",
+     "doi": "10.1111/jsr.12744",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Effect of sleep deprivation on emotional working memory",
+     "similarity": 1.0
+    },
+    {
+     "title": "Association between free-living sleep and memory and attention in healthy adolescents.",
+     "doi": "10.1038/s41598-020-73774-x",
+     "status": "exact",
+     "exists": true,
+     "doi_ok": true,
+     "index": "OpenAlex",
+     "matched_title": "Association between free-living sleep and memory and attention in healthy adolescents",
+     "similarity": 1.0
+    }
+   ]
+  }
+ },
+ "shootout": {
+  "Computer science": [
+   {
+    "model": "google/gemini-3.6-flash",
+    "status": "done",
+    "error": null,
+    "seconds": 147,
+    "cost_usd": 0.166832,
+    "metrics": {
+     "sentences": 22,
+     "claims": 19,
+     "verified": 18,
+     "weak": 1,
+     "unsupported": 0,
+     "removed": 1,
+     "papers_cited": 8,
+     "first_pass": {
+      "sentences": 23,
+      "claims": 19,
+      "verified": 15,
+      "weak": 4,
+      "unsupported": 1,
+      "removed": 0,
+      "papers_cited": 9
+     },
+     "revised_paragraphs": 4
+    },
+    "judge_first": {
+     "n": 19,
+     "supported": 16,
+     "partial": 3,
+     "unsupported": 0,
+     "supported_rate": 0.842
+    },
+    "judge_final": {
+     "n": 19,
+     "supported": 18,
+     "partial": 1,
+     "unsupported": 0,
+     "supported_rate": 0.947
+    }
+   },
+   {
+    "model": "google/gemini-3.5-flash-lite",
+    "status": "done",
+    "error": null,
+    "seconds": 9,
+    "cost_usd": 0.013862,
+    "metrics": {
+     "sentences": 22,
+     "claims": 20,
+     "verified": 20,
+     "weak": 0,
+     "unsupported": 0,
+     "removed": 0,
+     "papers_cited": 9,
+     "first_pass": {
+      "sentences": 22,
+      "claims": 20,
+      "verified": 20,
+      "weak": 0,
+      "unsupported": 0,
+      "removed": 0,
+      "papers_cited": 9
+     },
+     "revised_paragraphs": 0
+    },
+    "judge_first": {
+     "n": 20,
+     "supported": 17,
+     "partial": 3,
+     "unsupported": 0,
+     "supported_rate": 0.85
+    },
+    "judge_final": {
+     "n": 20,
+     "supported": 17,
+     "partial": 3,
+     "unsupported": 0,
+     "supported_rate": 0.85
+    }
+   },
+   {
+    "model": "deepseek/deepseek-v4-flash",
+    "status": "failed",
+    "error": "RuntimeError: LLM call failed after 6 attempts: Empty response",
+    "seconds": 478,
+    "cost_usd": 0.015445,
+    "metrics": {}
+   },
+   {
+    "model": "z-ai/glm-5.2",
+    "status": "done",
+    "error": null,
+    "seconds": 27,
+    "cost_usd": 0.062291,
+    "metrics": {
+     "sentences": 30,
+     "claims": 27,
+     "verified": 27,
+     "weak": 0,
+     "unsupported": 0,
+     "removed": 0,
+     "papers_cited": 9,
+     "first_pass": {
+      "sentences": 29,
+      "claims": 26,
+      "verified": 23,
+      "weak": 3,
+      "unsupported": 0,
+      "removed": 0,
+      "papers_cited": 9
+     },
+     "revised_paragraphs": 2
+    },
+    "judge_first": {
+     "n": 26,
+     "supported": 24,
+     "partial": 2,
+     "unsupported": 0,
+     "supported_rate": 0.923
+    },
+    "judge_final": {
+     "n": 27,
+     "supported": 26,
+     "partial": 1,
+     "unsupported": 0,
+     "supported_rate": 0.963
+    }
+   }
+  ],
+  "Economics / climate policy": [
+   {
+    "model": "google/gemini-3.6-flash",
+    "status": "done",
+    "error": null,
+    "seconds": 98,
+    "cost_usd": 0.15116,
+    "metrics": {
+     "sentences": 24,
+     "claims": 20,
+     "verified": 16,
+     "weak": 3,
+     "unsupported": 0,
+     "removed": 1,
+     "papers_cited": 8,
+     "first_pass": {
+      "sentences": 24,
+      "claims": 20,
+      "verified": 15,
+      "weak": 4,
+      "unsupported": 2,
+      "removed": 0,
+      "papers_cited": 8
+     },
+     "revised_paragraphs": 4
+    },
+    "judge_first": {
+     "n": 20,
+     "supported": 12,
+     "partial": 7,
+     "unsupported": 1,
+     "supported_rate": 0.6
+    },
+    "judge_final": {
+     "n": 19,
+     "supported": 16,
+     "partial": 3,
+     "unsupported": 0,
+     "supported_rate": 0.842
+    }
+   },
+   {
+    "model": "google/gemini-3.5-flash-lite",
+    "status": "done",
+    "error": null,
+    "seconds": 11,
+    "cost_usd": 0.016943,
+    "metrics": {
+     "sentences": 15,
+     "claims": 15,
+     "verified": 13,
+     "weak": 1,
+     "unsupported": 0,
+     "removed": 1,
+     "papers_cited": 8,
+     "first_pass": {
+      "sentences": 15,
+      "claims": 15,
+      "verified": 13,
+      "weak": 1,
+      "unsupported": 1,
+      "removed": 0,
+      "papers_cited": 8
+     },
+     "revised_paragraphs": 2
+    },
+    "judge_first": {
+     "n": 15,
+     "supported": 12,
+     "partial": 2,
+     "unsupported": 1,
+     "supported_rate": 0.8
+    },
+    "judge_final": {
+     "n": 14,
+     "supported": 9,
+     "partial": 5,
+     "unsupported": 0,
+     "supported_rate": 0.643
+    }
+   },
+   {
+    "model": "deepseek/deepseek-v4-flash",
+    "status": "failed",
+    "error": "ValueError: Could not parse JSON from LLM response: {\n  \"sentences\": [\n    {\n      \"text\": \"The available evidence can be grouped into firm-level, sectoral, and national studies.\",\n      \"kind\": \"connective\",\n      \"citations\": [],\n      \"evidence\": []",
+    "seconds": 193,
+    "cost_usd": 0.009938,
+    "metrics": {}
+   },
+   {
+    "model": "z-ai/glm-5.2",
+    "status": "done",
+    "error": null,
+    "seconds": 36,
+    "cost_usd": 0.09822,
+    "metrics": {
+     "sentences": 29,
+     "claims": 24,
+     "verified": 20,
+     "weak": 4,
+     "unsupported": 0,
+     "removed": 0,
+     "papers_cited": 9,
+     "first_pass": {
+      "sentences": 29,
+      "claims": 24,
+      "verified": 17,
+      "weak": 5,
+      "unsupported": 2,
+      "removed": 0,
+      "papers_cited": 9
+     },
+     "revised_paragraphs": 3
+    },
+    "judge_first": {
+     "n": 24,
+     "supported": 19,
+     "partial": 4,
+     "unsupported": 1,
+     "supported_rate": 0.792
+    },
+    "judge_final": {
+     "n": 24,
+     "supported": 17,
+     "partial": 7,
+     "unsupported": 0,
+     "supported_rate": 0.708
+    }
+   }
+  ],
+  "Psychology / neuroscience": [
+   {
+    "model": "google/gemini-3.6-flash",
+    "status": "done",
+    "error": null,
+    "seconds": 166,
+    "cost_usd": 0.15428,
+    "metrics": {
+     "sentences": 27,
+     "claims": 23,
+     "verified": 22,
+     "weak": 1,
+     "unsupported": 0,
+     "removed": 0,
+     "papers_cited": 10,
+     "first_pass": {
+      "sentences": 27,
+      "claims": 23,
+      "verified": 18,
+      "weak": 5,
+      "unsupported": 0,
+      "removed": 0,
+      "papers_cited": 10
+     },
+     "revised_paragraphs": 3
+    },
+    "judge_first": {
+     "n": 23,
+     "supported": 19,
+     "partial": 4,
+     "unsupported": 0,
+     "supported_rate": 0.826
+    },
+    "judge_final": {
+     "n": 23,
+     "supported": 20,
+     "partial": 3,
+     "unsupported": 0,
+     "supported_rate": 0.87
+    }
+   },
+   {
+    "model": "google/gemini-3.5-flash-lite",
+    "status": "done",
+    "error": null,
+    "seconds": 9,
+    "cost_usd": 0.011183,
+    "metrics": {
+     "sentences": 17,
+     "claims": 16,
+     "verified": 16,
+     "weak": 0,
+     "unsupported": 0,
+     "removed": 0,
+     "papers_cited": 9,
+     "first_pass": {
+      "sentences": 17,
+      "claims": 16,
+      "verified": 16,
+      "weak": 0,
+      "unsupported": 0,
+      "removed": 0,
+      "papers_cited": 9
+     },
+     "revised_paragraphs": 0
+    },
+    "judge_first": {
+     "n": 16,
+     "supported": 16,
+     "partial": 0,
+     "unsupported": 0,
+     "supported_rate": 1.0
+    },
+    "judge_final": {
+     "n": 16,
+     "supported": 16,
+     "partial": 0,
+     "unsupported": 0,
+     "supported_rate": 1.0
+    }
+   },
+   {
+    "model": "deepseek/deepseek-v4-flash",
+    "status": "failed",
+    "error": "ValueError: Could not parse JSON from LLM response: {\n  \"sentences\": [\n",
+    "seconds": 142,
+    "cost_usd": 0.008909,
+    "metrics": {}
+   },
+   {
+    "model": "z-ai/glm-5.2",
+    "status": "done",
+    "error": null,
+    "seconds": 33,
+    "cost_usd": 0.050638,
+    "metrics": {
+     "sentences": 28,
+     "claims": 23,
+     "verified": 22,
+     "weak": 1,
+     "unsupported": 0,
+     "removed": 0,
+     "papers_cited": 10,
+     "first_pass": {
+      "sentences": 28,
+      "claims": 23,
+      "verified": 22,
+      "weak": 1,
+      "unsupported": 1,
+      "removed": 0,
+      "papers_cited": 10
+     },
+     "revised_paragraphs": 1
+    },
+    "judge_first": {
+     "n": 23,
+     "supported": 22,
+     "partial": 1,
+     "unsupported": 0,
+     "supported_rate": 0.957
+    },
+    "judge_final": {
+     "n": 23,
+     "supported": 22,
+     "partial": 1,
+     "unsupported": 0,
+     "supported_rate": 0.957
+    }
+   }
+  ]
+ }
+}

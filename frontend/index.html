@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Ibid — research you can check</title>
+    <script>
+      // Set the theme before the first paint, so a dark-mode visit never flashes white.
+      (function () {
+        var pref = 'system';
+        try { pref = localStorage.getItem('ibid.theme') || 'system'; } catch (e) {}
+        var dark = pref === 'dark' || (pref === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+      })();
+    </script>
+    <meta name="description" content="Ibid searches OpenAlex, Semantic Scholar, arXiv and PubMed, extracts each paper's findings, and checks every one against the sentence it came from." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

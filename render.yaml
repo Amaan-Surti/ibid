@@ -1,0 +1,22 @@
+# Render blueprint: New → Blueprint → pick this repo. Secrets are entered in the dashboard, never committed.
+services:
+  - type: web
+    name: ibid
+    runtime: docker
+    plan: starter            # needs a persistent disk; the free plan loses the database on every restart
+    healthCheckPath: /api/health
+    disk:
+      name: ibid-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OPENALEX_API_KEY
+        sync: false
+      - key: S2_API_KEY
+        sync: false
+      - key: UNPAYWALL_EMAIL
+        sync: false
+      - key: OPENROUTER_DATA_COLLECTION
+        value: deny
